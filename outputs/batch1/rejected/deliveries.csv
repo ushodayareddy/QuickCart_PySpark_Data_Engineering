@@ -1,0 +1,3 @@
+delivery_id,order_id,dispatch_date,delivery_date,delivery_status,courier_partner,_corrupt_record,rejection_reason,raw_record_json
+DEL100000002,O10000002,bad,,IN_TRANSIT,ParcelGo,,INVALID_DATE,"{\"delivery_id\":\"DEL100000002\",\"order_id\":\"O10000002\",\"dispatch_date\":\"bad\",\"delivery_date\":null,\"delivery_status\":\"IN_TRANSIT\",\"courier_partner\":\"ParcelGo\"}"
+DEL100000001,O10000001,2026-11-20,2026-11-19,DELIVERED,QuickShip,,A6_04,"{\"delivery_id\":\"DEL100000001\",\"order_id\":\"O10000001\",\"dispatch_date\":\"2026-11-20\",\"delivery_date\":\"2026-11-19\",\"delivery_status\":\"DELIVERED\",\"courier_partner\":\"QuickShip\"}"

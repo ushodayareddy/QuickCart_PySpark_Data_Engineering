@@ -1,0 +1,29 @@
+PASS: customers: source = clean + rejected, matches reports
+PASS: customers: nonempty unique accepted business keys
+PASS: customers: rejection reasons and original raw values preserved
+PASS: products: source = clean + rejected, matches reports
+PASS: products: nonempty unique accepted business keys
+PASS: products: rejection reasons and original raw values preserved
+PASS: orders: source = clean + rejected, matches reports
+PASS: orders: nonempty unique accepted business keys
+PASS: orders: rejection reasons and original raw values preserved
+PASS: payments: source = clean + rejected, matches reports
+PASS: payments: nonempty unique accepted business keys
+PASS: payments: rejection reasons and original raw values preserved
+PASS: deliveries: source = clean + rejected, matches reports
+PASS: deliveries: nonempty unique accepted business keys
+PASS: deliveries: rejection reasons and original raw values preserved
+PASS: all accepted order lines: foreign keys, quantity, price, discount, dates and channel valid
+PASS: A6 conflicting order status: none remains in clean facts
+PASS: accepted master, payment and delivery values pass independent checks
+PASS: pre-integration financial control independently reconciles
+PASS: T06 all accepted nonblank source conversions valid
+PASS: all missing/unmatched payment and delivery order links preserved
+PASS: exact duplicate order line retained once and extra row rejected
+PASS: A6_02 all affected order lines quarantined
+PASS: A6_01 repeated payment references identified
+PASS: A6_03 high value flagged but kept
+PASS: A6_04 reversed delivery dates rejected
+PASS: T06 malformed numeric/date samples found before correction
+PASS: synthetic orphan payment and delivery deliberately preserved
+ALL INDEPENDENT INGESTION CHECKS PASSED. Net sales control: 404727387.80

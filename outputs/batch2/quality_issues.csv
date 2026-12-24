@@ -1,0 +1,27 @@
+rule_id,record_key,severity,reason,dataset
+INVALID_DATE,C00004,ERROR,Malformed or missing required date,customers
+A6_03,L200003722,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L200002218,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L200003205,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L200003040,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L200000827,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L200001216,ERROR,Product absent from accepted master,orders
+A6_03,L200000809,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRICE,P0008,ERROR,Price must be greater than zero,products
+DUPLICATE_KEY,P0011,ERROR,Extra exact duplicate row,products
+A6_03,L200003568,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200003803,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L200002661,ERROR,Product absent from accepted master,orders
+A6_03,L200003191,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L200002743,ERROR,Product absent from accepted master,orders
+A6_03,L200001429,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200002019,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200000448,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+DUPLICATE_KEY,C00011,ERROR,Extra exact duplicate row,customers
+A6_03,L200002526,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200001520,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200000764,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L200000923,ERROR,Product absent from accepted master,orders
+A6_03,L200002512,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200003339,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L200003505,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders

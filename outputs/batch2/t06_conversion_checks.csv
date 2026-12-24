@@ -1,0 +1,11 @@
+dataset,field,conversion_failures_before,conversion_failures_after,accepted_nulls_including_optional
+customers,registration_date,1,0,0
+products,list_price,0,0,0
+orders,order_date,0,0,0
+orders,quantity,0,0,0
+orders,unit_price,0,0,0
+orders,discount,0,0,0
+payments,payment_date,0,0,0
+payments,payment_amount,0,0,0
+deliveries,dispatch_date,0,0,138
+deliveries,delivery_date,0,0,436

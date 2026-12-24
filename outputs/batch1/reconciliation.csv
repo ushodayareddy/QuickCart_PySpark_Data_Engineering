@@ -1,0 +1,6 @@
+dataset,source_rows,accepted_rows,rejected_rows,valid_pct
+customers,5001,4999,2,99.96
+products,501,499,2,99.6008
+orders,100001,99790,211,99.789
+payments,49236,49231,5,99.9898
+deliveries,45819,45817,2,99.9956

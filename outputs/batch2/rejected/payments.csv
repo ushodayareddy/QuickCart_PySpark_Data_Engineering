@@ -1,0 +1,1 @@
+payment_id,order_id,payment_date,payment_method,payment_amount,payment_status,_corrupt_record,rejection_reason,raw_record_json

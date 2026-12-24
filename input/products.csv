@@ -1,0 +1,502 @@
+product_id,product_name,category,brand,list_price,active_flag
+P0001,Football 0001,Sports,QuickBrand 09,2204.00,1
+P0002,Power Bank 0002,Electronics,QuickBrand 03,14990.00,1
+P0003,Bedsheet 0003,Home,QuickBrand 20,2386.00,1
+P0004,Backpack 0004,Fashion,QuickBrand 01,366.00,1
+P0005,T-shirt 0005,Fashion,QuickBrand 10,1098.00,1
+P0006,Power Bank 0006,Electronics,QuickBrand 03,10406.00,1
+P0007,Yoga Mat 0007,Sports,QuickBrand 14,2486.00,1
+P0008,Rice 0008,Grocery,QuickBrand 17,-1,1
+P0009,Power Bank 0009,Electronics,QuickBrand 05,3726.00,1
+P0010,Sunscreen 0010,Beauty,QuickBrand 18,626.00,1
+P0011,Shoes 0011,Fashion,QuickBrand 01,962.00,1
+P0012,Coffee 0012,Grocery,QuickBrand 12,2361.00,1
+P0013,Shampoo 0013,Beauty,QuickBrand 04,682.00,1
+P0014,Moisturizer 0014,Beauty,QuickBrand 19,819.00,1
+P0015,Coffee 0015,Grocery,QuickBrand 19,1609.00,1
+P0016,Sunscreen 0016,Beauty,QuickBrand 13,1716.00,1
+P0017,Soap 0017,Beauty,QuickBrand 17,1853.00,1
+P0018,Sunscreen 0018,Beauty,QuickBrand 13,2469.00,1
+P0019,Oats 0019,Grocery,QuickBrand 03,2036.00,1
+P0020,Shoes 0020,Fashion,QuickBrand 15,588.00,1
+P0021,Football 0021,Sports,QuickBrand 05,1045.00,1
+P0022,Football 0022,Sports,QuickBrand 15,878.00,1
+P0023,Rice 0023,Grocery,QuickBrand 03,1644.00,1
+P0024,Water Bottle 0024,Sports,QuickBrand 13,1162.00,1
+P0025,Power Bank 0025,Electronics,QuickBrand 20,7845.00,1
+P0026,Storage Box 0026,Home,QuickBrand 01,729.00,1
+P0027,Yoga Mat 0027,Sports,QuickBrand 01,1696.00,1
+P0028,Soap 0028,Beauty,QuickBrand 18,296.00,1
+P0029,Moisturizer 0029,Beauty,QuickBrand 04,151.00,1
+P0030,Tea 0030,Grocery,QuickBrand 09,1029.00,1
+P0031,Coffee 0031,Grocery,QuickBrand 19,824.00,1
+P0032,Dumbbell 0032,Sports,QuickBrand 10,1928.00,1
+P0033,Jacket 0033,Fashion,QuickBrand 02,1727.00,1
+P0034,Bedsheet 0034,Home,QuickBrand 09,338.00,1
+P0035,Sunscreen 0035,Beauty,QuickBrand 19,1306.00,1
+P0036,Earbuds 0036,Electronics,QuickBrand 08,14481.00,1
+P0037,Storage Box 0037,Home,QuickBrand 16,756.00,1
+P0038,Bedsheet 0038,Home,QuickBrand 08,2025.00,1
+P0039,Keyboard 0039,Electronics,QuickBrand 09,9602.00,1
+P0040,Jacket 0040,Fashion,QuickBrand 19,628.00,1
+P0041,Speaker 0041,Electronics,QuickBrand 10,2192.00,1
+P0042,Oats 0042,Grocery,QuickBrand 01,2441.00,1
+P0043,Water Bottle 0043,Sports,QuickBrand 01,2005.00,1
+P0044,Backpack 0044,Fashion,QuickBrand 08,324.00,1
+P0045,Water Bottle 0045,Sports,QuickBrand 16,285.00,1
+P0046,Shoes 0046,Fashion,QuickBrand 14,274.00,1
+P0047,Shoes 0047,Fashion,QuickBrand 14,1869.00,1
+P0048,Yoga Mat 0048,Sports,QuickBrand 18,834.00,1
+P0049,Lamp 0049,Home,QuickBrand 12,1503.00,1
+P0050,Football 0050,Sports,QuickBrand 12,551.00,1
+P0051,Yoga Mat 0051,Sports,QuickBrand 20,694.00,1
+P0052,Cookware 0052,Home,QuickBrand 16,2472.00,1
+P0053,Keyboard 0053,Electronics,QuickBrand 13,9826.00,1
+P0054,Jacket 0054,Fashion,QuickBrand 01,1893.00,1
+P0055,Soap 0055,Beauty,QuickBrand 07,83.00,1
+P0056,Shoes 0056,Fashion,QuickBrand 11,101.00,1
+P0057,Cookware 0057,Home,QuickBrand 05,1425.00,1
+P0058,Bedsheet 0058,Home,QuickBrand 19,2022.00,1
+P0059,Backpack 0059,Fashion,QuickBrand 15,1643.00,1
+P0060,Sunscreen 0060,Beauty,QuickBrand 02,1158.00,1
+P0061,Shampoo 0061,Beauty,QuickBrand 16,919.00,1
+P0062,Football 0062,Sports,QuickBrand 10,2249.00,1
+P0063,Coffee 0063,Grocery,QuickBrand 04,461.00,1
+P0064,Football 0064,Sports,QuickBrand 12,1579.00,1
+P0065,Rice 0065,Grocery,QuickBrand 04,2261.00,1
+P0066,Jacket 0066,Fashion,QuickBrand 06,1890.00,1
+P0067,Sunscreen 0067,Beauty,QuickBrand 17,2442.00,1
+P0068,Soap 0068,Beauty,QuickBrand 19,562.00,1
+P0069,Football 0069,Sports,QuickBrand 16,153.00,1
+P0070,Moisturizer 0070,Beauty,QuickBrand 12,2214.00,1
+P0071,Moisturizer 0071,Beauty,QuickBrand 12,1081.00,1
+P0072,Yoga Mat 0072,Sports,QuickBrand 13,170.00,1
+P0073,Power Bank 0073,Electronics,QuickBrand 04,10819.00,1
+P0074,Backpack 0074,Fashion,QuickBrand 07,1298.00,1
+P0075,Lamp 0075,Home,QuickBrand 02,610.00,1
+P0076,Speaker 0076,Electronics,QuickBrand 19,8763.00,1
+P0077,Shampoo 0077,Beauty,QuickBrand 18,2481.00,1
+P0078,T-shirt 0078,Fashion,QuickBrand 13,2103.00,1
+P0079,T-shirt 0079,Fashion,QuickBrand 20,1051.00,1
+P0080,Soap 0080,Beauty,QuickBrand 05,1031.00,1
+P0081,Rice 0081,Grocery,QuickBrand 09,996.00,1
+P0082,T-shirt 0082,Fashion,QuickBrand 05,958.00,1
+P0083,Soap 0083,Beauty,QuickBrand 05,798.00,1
+P0084,Sunscreen 0084,Beauty,QuickBrand 13,1434.00,1
+P0085,Backpack 0085,Fashion,QuickBrand 05,1303.00,1
+P0086,Backpack 0086,Fashion,QuickBrand 20,2311.00,1
+P0087,Dumbbell 0087,Sports,QuickBrand 12,229.00,1
+P0088,Earbuds 0088,Electronics,QuickBrand 04,14581.00,1
+P0089,Shoes 0089,Fashion,QuickBrand 01,1033.00,1
+P0090,Oats 0090,Grocery,QuickBrand 08,1209.00,1
+P0091,Moisturizer 0091,Beauty,QuickBrand 01,1214.00,1
+P0092,Yoga Mat 0092,Sports,QuickBrand 20,1860.00,1
+P0093,Tea 0093,Grocery,QuickBrand 09,2430.00,1
+P0094,Oats 0094,Grocery,QuickBrand 18,143.00,1
+P0095,Shampoo 0095,Beauty,QuickBrand 08,527.00,1
+P0096,Lamp 0096,Home,QuickBrand 09,2279.00,1
+P0097,Tea 0097,Grocery,QuickBrand 13,1300.00,1
+P0098,Power Bank 0098,Electronics,QuickBrand 02,3138.00,1
+P0099,Storage Box 0099,Home,QuickBrand 10,1912.00,1
+P0100,Water Bottle 0100,Sports,QuickBrand 09,1376.00,1
+P0101,Earbuds 0101,Electronics,QuickBrand 11,1686.00,1
+P0102,Earbuds 0102,Electronics,QuickBrand 15,13142.00,1
+P0103,Power Bank 0103,Electronics,QuickBrand 02,7378.00,1
+P0104,T-shirt 0104,Fashion,QuickBrand 17,1717.00,1
+P0105,Jacket 0105,Fashion,QuickBrand 18,282.00,1
+P0106,Tea 0106,Grocery,QuickBrand 18,2390.00,1
+P0107,Oats 0107,Grocery,QuickBrand 06,477.00,1
+P0108,Sunscreen 0108,Beauty,QuickBrand 06,678.00,1
+P0109,Dumbbell 0109,Sports,QuickBrand 20,919.00,1
+P0110,Coffee 0110,Grocery,QuickBrand 02,388.00,1
+P0111,Backpack 0111,Fashion,QuickBrand 03,1157.00,1
+P0112,Oats 0112,Grocery,QuickBrand 18,2040.00,1
+P0113,Moisturizer 0113,Beauty,QuickBrand 16,2221.00,1
+P0114,Tea 0114,Grocery,QuickBrand 12,1399.00,1
+P0115,Speaker 0115,Electronics,QuickBrand 09,12947.00,1
+P0116,Storage Box 0116,Home,QuickBrand 08,470.00,1
+P0117,Keyboard 0117,Electronics,QuickBrand 17,888.00,1
+P0118,Storage Box 0118,Home,QuickBrand 01,1862.00,1
+P0119,Storage Box 0119,Home,QuickBrand 16,1343.00,1
+P0120,Football 0120,Sports,QuickBrand 05,725.00,1
+P0121,Power Bank 0121,Electronics,QuickBrand 07,12363.00,1
+P0122,Earbuds 0122,Electronics,QuickBrand 03,6818.00,1
+P0123,Cookware 0123,Home,QuickBrand 17,1506.00,1
+P0124,Dumbbell 0124,Sports,QuickBrand 10,1925.00,1
+P0125,Storage Box 0125,Home,QuickBrand 05,2404.00,1
+P0126,Soap 0126,Beauty,QuickBrand 02,1740.00,1
+P0127,T-shirt 0127,Fashion,QuickBrand 14,1619.00,1
+P0128,Moisturizer 0128,Beauty,QuickBrand 16,1396.00,1
+P0129,Coffee 0129,Grocery,QuickBrand 12,1633.00,1
+P0130,Football 0130,Sports,QuickBrand 15,1474.00,1
+P0131,Backpack 0131,Fashion,QuickBrand 10,2223.00,1
+P0132,Moisturizer 0132,Beauty,QuickBrand 10,937.00,1
+P0133,Tea 0133,Grocery,QuickBrand 04,674.00,1
+P0134,Shoes 0134,Fashion,QuickBrand 04,508.00,1
+P0135,Tea 0135,Grocery,QuickBrand 18,1660.00,1
+P0136,Shoes 0136,Fashion,QuickBrand 13,656.00,1
+P0137,Speaker 0137,Electronics,QuickBrand 15,3318.00,1
+P0138,Yoga Mat 0138,Sports,QuickBrand 06,1414.00,1
+P0139,Storage Box 0139,Home,QuickBrand 18,1487.00,1
+P0140,Bedsheet 0140,Home,QuickBrand 11,2463.00,1
+P0141,Tea 0141,Grocery,QuickBrand 19,878.00,1
+P0142,Football 0142,Sports,QuickBrand 09,2266.00,1
+P0143,Earbuds 0143,Electronics,QuickBrand 01,8749.00,1
+P0144,Coffee 0144,Grocery,QuickBrand 05,2450.00,1
+P0145,Rice 0145,Grocery,QuickBrand 20,1634.00,1
+P0146,Dumbbell 0146,Sports,QuickBrand 19,1586.00,1
+P0147,Power Bank 0147,Electronics,QuickBrand 04,964.00,1
+P0148,Sunscreen 0148,Beauty,QuickBrand 01,2038.00,1
+P0149,Shampoo 0149,Beauty,QuickBrand 08,329.00,1
+P0150,Moisturizer 0150,Beauty,QuickBrand 17,518.00,1
+P0151,T-shirt 0151,Fashion,QuickBrand 14,2380.00,1
+P0152,Rice 0152,Grocery,QuickBrand 06,1717.00,1
+P0153,Sunscreen 0153,Beauty,QuickBrand 02,437.00,1
+P0154,Yoga Mat 0154,Sports,QuickBrand 18,523.00,1
+P0155,Soap 0155,Beauty,QuickBrand 12,1063.00,1
+P0156,Shoes 0156,Fashion,QuickBrand 20,1254.00,1
+P0157,Shampoo 0157,Beauty,QuickBrand 05,2478.00,1
+P0158,Yoga Mat 0158,Sports,QuickBrand 13,995.00,1
+P0159,Tea 0159,Grocery,QuickBrand 05,2124.00,1
+P0160,Sunscreen 0160,Beauty,QuickBrand 20,2338.00,1
+P0161,Cookware 0161,Home,QuickBrand 12,1977.00,1
+P0162,Coffee 0162,Grocery,QuickBrand 19,1518.00,1
+P0163,Storage Box 0163,Home,QuickBrand 14,211.00,1
+P0164,Backpack 0164,Fashion,QuickBrand 16,175.00,1
+P0165,Backpack 0165,Fashion,QuickBrand 01,1877.00,1
+P0166,Water Bottle 0166,Sports,QuickBrand 05,1835.00,1
+P0167,Shampoo 0167,Beauty,QuickBrand 14,2364.00,1
+P0168,Rice 0168,Grocery,QuickBrand 09,1824.00,1
+P0169,Jacket 0169,Fashion,QuickBrand 17,530.00,1
+P0170,Coffee 0170,Grocery,QuickBrand 17,2437.00,1
+P0171,Water Bottle 0171,Sports,QuickBrand 06,2101.00,1
+P0172,Shampoo 0172,Beauty,QuickBrand 06,250.00,1
+P0173,Bedsheet 0173,Home,QuickBrand 01,474.00,1
+P0174,T-shirt 0174,Fashion,QuickBrand 13,2312.00,1
+P0175,Shampoo 0175,Beauty,QuickBrand 10,964.00,1
+P0176,Moisturizer 0176,Beauty,QuickBrand 03,1891.00,1
+P0177,Oats 0177,Grocery,QuickBrand 11,2150.00,1
+P0178,Shoes 0178,Fashion,QuickBrand 19,180.00,1
+P0179,Sunscreen 0179,Beauty,QuickBrand 13,437.00,1
+P0180,Jacket 0180,Fashion,QuickBrand 14,463.00,1
+P0181,Moisturizer 0181,Beauty,QuickBrand 12,2205.00,1
+P0182,Bedsheet 0182,Home,QuickBrand 01,1539.00,1
+P0183,Backpack 0183,Fashion,QuickBrand 03,213.00,1
+P0184,Bedsheet 0184,Home,QuickBrand 07,1569.00,1
+P0185,Shampoo 0185,Beauty,QuickBrand 08,2260.00,1
+P0186,Jacket 0186,Fashion,QuickBrand 15,2207.00,1
+P0187,Power Bank 0187,Electronics,QuickBrand 03,14703.00,1
+P0188,Jacket 0188,Fashion,QuickBrand 06,1796.00,1
+P0189,Rice 0189,Grocery,QuickBrand 07,579.00,1
+P0190,Shampoo 0190,Beauty,QuickBrand 08,257.00,1
+P0191,T-shirt 0191,Fashion,QuickBrand 19,2479.00,1
+P0192,Backpack 0192,Fashion,QuickBrand 19,369.00,1
+P0193,Moisturizer 0193,Beauty,QuickBrand 18,1028.00,1
+P0194,Bedsheet 0194,Home,QuickBrand 13,172.00,1
+P0195,Power Bank 0195,Electronics,QuickBrand 15,7645.00,1
+P0196,Coffee 0196,Grocery,QuickBrand 08,2228.00,1
+P0197,Cookware 0197,Home,QuickBrand 08,588.00,1
+P0198,Earbuds 0198,Electronics,QuickBrand 11,5278.00,1
+P0199,Bedsheet 0199,Home,QuickBrand 02,1674.00,1
+P0200,Lamp 0200,Home,QuickBrand 09,345.00,1
+P0201,Bedsheet 0201,Home,QuickBrand 06,1588.00,1
+P0202,Storage Box 0202,Home,QuickBrand 07,1919.00,1
+P0203,Lamp 0203,Home,QuickBrand 06,881.00,1
+P0204,Tea 0204,Grocery,QuickBrand 20,428.00,1
+P0205,Bedsheet 0205,Home,QuickBrand 08,2169.00,1
+P0206,Speaker 0206,Electronics,QuickBrand 15,11422.00,1
+P0207,Bedsheet 0207,Home,QuickBrand 03,164.00,1
+P0208,Water Bottle 0208,Sports,QuickBrand 17,448.00,1
+P0209,Earbuds 0209,Electronics,QuickBrand 11,3212.00,1
+P0210,Backpack 0210,Fashion,QuickBrand 14,1956.00,1
+P0211,Speaker 0211,Electronics,QuickBrand 04,8821.00,1
+P0212,Rice 0212,Grocery,QuickBrand 02,393.00,1
+P0213,Backpack 0213,Fashion,QuickBrand 05,2005.00,1
+P0214,Coffee 0214,Grocery,QuickBrand 11,1058.00,1
+P0215,Shampoo 0215,Beauty,QuickBrand 03,2191.00,1
+P0216,Backpack 0216,Fashion,QuickBrand 01,1567.00,1
+P0217,Soap 0217,Beauty,QuickBrand 07,2081.00,1
+P0218,Storage Box 0218,Home,QuickBrand 09,1996.00,1
+P0219,Lamp 0219,Home,QuickBrand 12,574.00,1
+P0220,Rice 0220,Grocery,QuickBrand 12,2376.00,1
+P0221,Bedsheet 0221,Home,QuickBrand 05,1996.00,1
+P0222,Lamp 0222,Home,QuickBrand 12,698.00,1
+P0223,Earbuds 0223,Electronics,QuickBrand 01,11586.00,1
+P0224,T-shirt 0224,Fashion,QuickBrand 18,436.00,1
+P0225,Earbuds 0225,Electronics,QuickBrand 11,8215.00,1
+P0226,Bedsheet 0226,Home,QuickBrand 01,244.00,1
+P0227,Water Bottle 0227,Sports,QuickBrand 10,641.00,1
+P0228,Shoes 0228,Fashion,QuickBrand 18,1984.00,1
+P0229,Shampoo 0229,Beauty,QuickBrand 02,1709.00,1
+P0230,Speaker 0230,Electronics,QuickBrand 05,12267.00,1
+P0231,Shoes 0231,Fashion,QuickBrand 14,1730.00,1
+P0232,Water Bottle 0232,Sports,QuickBrand 18,2028.00,1
+P0233,Lamp 0233,Home,QuickBrand 20,204.00,1
+P0234,Shoes 0234,Fashion,QuickBrand 10,2359.00,1
+P0235,Shoes 0235,Fashion,QuickBrand 06,1391.00,1
+P0236,Water Bottle 0236,Sports,QuickBrand 10,2351.00,1
+P0237,Coffee 0237,Grocery,QuickBrand 16,894.00,1
+P0238,Sunscreen 0238,Beauty,QuickBrand 04,1482.00,1
+P0239,Shampoo 0239,Beauty,QuickBrand 15,2093.00,1
+P0240,Coffee 0240,Grocery,QuickBrand 14,1284.00,1
+P0241,Jacket 0241,Fashion,QuickBrand 06,1866.00,1
+P0242,T-shirt 0242,Fashion,QuickBrand 16,1452.00,1
+P0243,Lamp 0243,Home,QuickBrand 05,1906.00,1
+P0244,Water Bottle 0244,Sports,QuickBrand 19,1140.00,1
+P0245,Dumbbell 0245,Sports,QuickBrand 20,1217.00,1
+P0246,Power Bank 0246,Electronics,QuickBrand 17,3030.00,1
+P0247,Sunscreen 0247,Beauty,QuickBrand 20,413.00,1
+P0248,Keyboard 0248,Electronics,QuickBrand 12,9074.00,1
+P0249,Jacket 0249,Fashion,QuickBrand 01,2364.00,1
+P0250,Power Bank 0250,Electronics,QuickBrand 20,10547.00,1
+P0251,Moisturizer 0251,Beauty,QuickBrand 16,1837.00,1
+P0252,Coffee 0252,Grocery,QuickBrand 09,2197.00,1
+P0253,Soap 0253,Beauty,QuickBrand 10,1922.00,1
+P0254,Rice 0254,Grocery,QuickBrand 17,1868.00,1
+P0255,Backpack 0255,Fashion,QuickBrand 13,601.00,1
+P0256,Sunscreen 0256,Beauty,QuickBrand 04,317.00,1
+P0257,Football 0257,Sports,QuickBrand 05,95.00,1
+P0258,Yoga Mat 0258,Sports,QuickBrand 06,238.00,1
+P0259,Sunscreen 0259,Beauty,QuickBrand 02,2024.00,1
+P0260,Power Bank 0260,Electronics,QuickBrand 19,13449.00,1
+P0261,Moisturizer 0261,Beauty,QuickBrand 01,536.00,1
+P0262,T-shirt 0262,Fashion,QuickBrand 02,499.00,1
+P0263,Moisturizer 0263,Beauty,QuickBrand 10,2023.00,1
+P0264,Football 0264,Sports,QuickBrand 10,710.00,1
+P0265,Sunscreen 0265,Beauty,QuickBrand 17,1058.00,1
+P0266,Earbuds 0266,Electronics,QuickBrand 12,6474.00,1
+P0267,Rice 0267,Grocery,QuickBrand 12,446.00,1
+P0268,Dumbbell 0268,Sports,QuickBrand 19,1849.00,1
+P0269,Sunscreen 0269,Beauty,QuickBrand 02,256.00,1
+P0270,Speaker 0270,Electronics,QuickBrand 04,5233.00,1
+P0271,Shampoo 0271,Beauty,QuickBrand 16,307.00,1
+P0272,Shampoo 0272,Beauty,QuickBrand 14,1873.00,1
+P0273,Coffee 0273,Grocery,QuickBrand 09,1595.00,1
+P0274,Power Bank 0274,Electronics,QuickBrand 17,4707.00,1
+P0275,Jacket 0275,Fashion,QuickBrand 16,919.00,1
+P0276,Moisturizer 0276,Beauty,QuickBrand 10,104.00,1
+P0277,Dumbbell 0277,Sports,QuickBrand 19,1069.00,1
+P0278,Shampoo 0278,Beauty,QuickBrand 02,1467.00,1
+P0279,Rice 0279,Grocery,QuickBrand 01,525.00,1
+P0280,Tea 0280,Grocery,QuickBrand 02,584.00,1
+P0281,Moisturizer 0281,Beauty,QuickBrand 18,929.00,1
+P0282,Keyboard 0282,Electronics,QuickBrand 15,4798.00,1
+P0283,Keyboard 0283,Electronics,QuickBrand 01,5994.00,1
+P0284,Storage Box 0284,Home,QuickBrand 05,654.00,1
+P0285,Keyboard 0285,Electronics,QuickBrand 14,13574.00,1
+P0286,Earbuds 0286,Electronics,QuickBrand 02,14812.00,1
+P0287,Soap 0287,Beauty,QuickBrand 07,2329.00,1
+P0288,Sunscreen 0288,Beauty,QuickBrand 08,2325.00,1
+P0289,Backpack 0289,Fashion,QuickBrand 13,1487.00,1
+P0290,Speaker 0290,Electronics,QuickBrand 16,14598.00,1
+P0291,Soap 0291,Beauty,QuickBrand 20,1629.00,1
+P0292,Jacket 0292,Fashion,QuickBrand 01,890.00,1
+P0293,T-shirt 0293,Fashion,QuickBrand 20,2492.00,1
+P0294,Moisturizer 0294,Beauty,QuickBrand 18,2293.00,1
+P0295,Water Bottle 0295,Sports,QuickBrand 16,1317.00,1
+P0296,Oats 0296,Grocery,QuickBrand 04,1647.00,1
+P0297,Speaker 0297,Electronics,QuickBrand 05,560.00,1
+P0298,Moisturizer 0298,Beauty,QuickBrand 16,363.00,1
+P0299,Bedsheet 0299,Home,QuickBrand 19,2232.00,1
+P0300,Coffee 0300,Grocery,QuickBrand 15,880.00,1
+P0301,Lamp 0301,Home,QuickBrand 05,560.00,1
+P0302,Rice 0302,Grocery,QuickBrand 20,1686.00,1
+P0303,Yoga Mat 0303,Sports,QuickBrand 12,1606.00,1
+P0304,Jacket 0304,Fashion,QuickBrand 04,1018.00,1
+P0305,Shampoo 0305,Beauty,QuickBrand 06,322.00,1
+P0306,Backpack 0306,Fashion,QuickBrand 16,639.00,1
+P0307,Cookware 0307,Home,QuickBrand 15,225.00,1
+P0308,Storage Box 0308,Home,QuickBrand 14,1006.00,1
+P0309,Storage Box 0309,Home,QuickBrand 15,1161.00,1
+P0310,Storage Box 0310,Home,QuickBrand 20,447.00,1
+P0311,Water Bottle 0311,Sports,QuickBrand 01,985.00,1
+P0312,Jacket 0312,Fashion,QuickBrand 13,200.00,1
+P0313,Backpack 0313,Fashion,QuickBrand 18,1190.00,1
+P0314,Water Bottle 0314,Sports,QuickBrand 02,617.00,1
+P0315,Football 0315,Sports,QuickBrand 17,2468.00,1
+P0316,Speaker 0316,Electronics,QuickBrand 05,6460.00,1
+P0317,Oats 0317,Grocery,QuickBrand 06,2055.00,1
+P0318,Shoes 0318,Fashion,QuickBrand 19,1506.00,1
+P0319,Yoga Mat 0319,Sports,QuickBrand 09,2212.00,1
+P0320,Sunscreen 0320,Beauty,QuickBrand 11,1050.00,1
+P0321,T-shirt 0321,Fashion,QuickBrand 07,739.00,1
+P0322,Shampoo 0322,Beauty,QuickBrand 17,1421.00,1
+P0323,Shampoo 0323,Beauty,QuickBrand 04,318.00,1
+P0324,Lamp 0324,Home,QuickBrand 02,606.00,1
+P0325,Moisturizer 0325,Beauty,QuickBrand 09,347.00,1
+P0326,Soap 0326,Beauty,QuickBrand 03,2038.00,1
+P0327,Cookware 0327,Home,QuickBrand 04,2455.00,1
+P0328,Tea 0328,Grocery,QuickBrand 10,2179.00,1
+P0329,Tea 0329,Grocery,QuickBrand 12,1427.00,1
+P0330,Storage Box 0330,Home,QuickBrand 19,149.00,1
+P0331,Bedsheet 0331,Home,QuickBrand 15,1177.00,1
+P0332,Moisturizer 0332,Beauty,QuickBrand 07,2367.00,1
+P0333,Soap 0333,Beauty,QuickBrand 18,1774.00,1
+P0334,Bedsheet 0334,Home,QuickBrand 04,2188.00,1
+P0335,Oats 0335,Grocery,QuickBrand 11,1806.00,1
+P0336,Rice 0336,Grocery,QuickBrand 17,2403.00,1
+P0337,Shampoo 0337,Beauty,QuickBrand 20,983.00,1
+P0338,Rice 0338,Grocery,QuickBrand 11,1292.00,1
+P0339,Water Bottle 0339,Sports,QuickBrand 13,1466.00,1
+P0340,Keyboard 0340,Electronics,QuickBrand 18,6934.00,1
+P0341,Cookware 0341,Home,QuickBrand 20,1710.00,1
+P0342,Lamp 0342,Home,QuickBrand 01,1036.00,1
+P0343,Earbuds 0343,Electronics,QuickBrand 16,11642.00,1
+P0344,Yoga Mat 0344,Sports,QuickBrand 16,1039.00,1
+P0345,Dumbbell 0345,Sports,QuickBrand 15,1283.00,1
+P0346,Rice 0346,Grocery,QuickBrand 20,597.00,1
+P0347,Shampoo 0347,Beauty,QuickBrand 03,408.00,1
+P0348,Tea 0348,Grocery,QuickBrand 04,1694.00,1
+P0349,Tea 0349,Grocery,QuickBrand 06,788.00,1
+P0350,Power Bank 0350,Electronics,QuickBrand 16,5327.00,1
+P0351,Speaker 0351,Electronics,QuickBrand 07,8680.00,1
+P0352,Shoes 0352,Fashion,QuickBrand 19,934.00,1
+P0353,Lamp 0353,Home,QuickBrand 09,900.00,1
+P0354,Dumbbell 0354,Sports,QuickBrand 17,1153.00,1
+P0355,Earbuds 0355,Electronics,QuickBrand 02,11061.00,1
+P0356,Lamp 0356,Home,QuickBrand 15,623.00,1
+P0357,Cookware 0357,Home,QuickBrand 11,2301.00,1
+P0358,Coffee 0358,Grocery,QuickBrand 10,1978.00,1
+P0359,Yoga Mat 0359,Sports,QuickBrand 16,2291.00,1
+P0360,Soap 0360,Beauty,QuickBrand 11,1764.00,1
+P0361,Power Bank 0361,Electronics,QuickBrand 12,6363.00,1
+P0362,Backpack 0362,Fashion,QuickBrand 15,2383.00,1
+P0363,Coffee 0363,Grocery,QuickBrand 04,341.00,1
+P0364,Oats 0364,Grocery,QuickBrand 08,2128.00,1
+P0365,Soap 0365,Beauty,QuickBrand 16,1380.00,1
+P0366,Yoga Mat 0366,Sports,QuickBrand 08,2212.00,1
+P0367,Sunscreen 0367,Beauty,QuickBrand 13,2086.00,1
+P0368,Tea 0368,Grocery,QuickBrand 01,2100.00,1
+P0369,Shampoo 0369,Beauty,QuickBrand 10,217.00,1
+P0370,Power Bank 0370,Electronics,QuickBrand 13,5503.00,1
+P0371,Lamp 0371,Home,QuickBrand 13,661.00,1
+P0372,Water Bottle 0372,Sports,QuickBrand 16,2339.00,1
+P0373,Sunscreen 0373,Beauty,QuickBrand 02,1940.00,1
+P0374,Storage Box 0374,Home,QuickBrand 15,1273.00,1
+P0375,Keyboard 0375,Electronics,QuickBrand 07,10654.00,1
+P0376,Bedsheet 0376,Home,QuickBrand 06,914.00,1
+P0377,Speaker 0377,Electronics,QuickBrand 13,1896.00,1
+P0378,Rice 0378,Grocery,QuickBrand 12,1453.00,1
+P0379,Storage Box 0379,Home,QuickBrand 14,1400.00,1
+P0380,Shoes 0380,Fashion,QuickBrand 06,2159.00,1
+P0381,Oats 0381,Grocery,QuickBrand 03,2241.00,1
+P0382,Coffee 0382,Grocery,QuickBrand 04,2429.00,1
+P0383,Water Bottle 0383,Sports,QuickBrand 08,2235.00,1
+P0384,Lamp 0384,Home,QuickBrand 09,991.00,1
+P0385,Shoes 0385,Fashion,QuickBrand 01,2301.00,1
+P0386,Dumbbell 0386,Sports,QuickBrand 14,387.00,1
+P0387,Sunscreen 0387,Beauty,QuickBrand 06,2447.00,1
+P0388,Oats 0388,Grocery,QuickBrand 06,656.00,1
+P0389,Storage Box 0389,Home,QuickBrand 14,1508.00,1
+P0390,Water Bottle 0390,Sports,QuickBrand 01,2155.00,1
+P0391,Oats 0391,Grocery,QuickBrand 01,2368.00,1
+P0392,Yoga Mat 0392,Sports,QuickBrand 06,2304.00,1
+P0393,Water Bottle 0393,Sports,QuickBrand 03,1264.00,1
+P0394,Shampoo 0394,Beauty,QuickBrand 14,2181.00,1
+P0395,Water Bottle 0395,Sports,QuickBrand 06,1868.00,1
+P0396,T-shirt 0396,Fashion,QuickBrand 05,460.00,1
+P0397,Sunscreen 0397,Beauty,QuickBrand 06,1150.00,1
+P0398,Backpack 0398,Fashion,QuickBrand 03,1319.00,1
+P0399,Sunscreen 0399,Beauty,QuickBrand 06,112.00,1
+P0400,Cookware 0400,Home,QuickBrand 19,813.00,1
+P0401,Water Bottle 0401,Sports,QuickBrand 05,2221.00,1
+P0402,Power Bank 0402,Electronics,QuickBrand 06,6629.00,1
+P0403,Soap 0403,Beauty,QuickBrand 16,1263.00,1
+P0404,Speaker 0404,Electronics,QuickBrand 09,13935.00,1
+P0405,Bedsheet 0405,Home,QuickBrand 10,1632.00,1
+P0406,Water Bottle 0406,Sports,QuickBrand 16,2137.00,1
+P0407,Cookware 0407,Home,QuickBrand 04,293.00,1
+P0408,Bedsheet 0408,Home,QuickBrand 15,1720.00,1
+P0409,Coffee 0409,Grocery,QuickBrand 15,603.00,1
+P0410,Lamp 0410,Home,QuickBrand 09,123.00,1
+P0411,Keyboard 0411,Electronics,QuickBrand 09,6433.00,1
+P0412,Soap 0412,Beauty,QuickBrand 11,134.00,1
+P0413,Soap 0413,Beauty,QuickBrand 02,106.00,1
+P0414,Moisturizer 0414,Beauty,QuickBrand 19,1645.00,1
+P0415,Tea 0415,Grocery,QuickBrand 16,382.00,1
+P0416,Sunscreen 0416,Beauty,QuickBrand 08,1462.00,1
+P0417,Soap 0417,Beauty,QuickBrand 16,1167.00,1
+P0418,Soap 0418,Beauty,QuickBrand 15,468.00,1
+P0419,Coffee 0419,Grocery,QuickBrand 16,2073.00,1
+P0420,Cookware 0420,Home,QuickBrand 08,1920.00,1
+P0421,Bedsheet 0421,Home,QuickBrand 13,884.00,1
+P0422,Jacket 0422,Fashion,QuickBrand 13,1933.00,1
+P0423,T-shirt 0423,Fashion,QuickBrand 11,934.00,1
+P0424,Shampoo 0424,Beauty,QuickBrand 14,1333.00,1
+P0425,Football 0425,Sports,QuickBrand 17,2397.00,1
+P0426,Shoes 0426,Fashion,QuickBrand 05,249.00,1
+P0427,Water Bottle 0427,Sports,QuickBrand 01,1200.00,1
+P0428,Moisturizer 0428,Beauty,QuickBrand 12,1871.00,1
+P0429,Water Bottle 0429,Sports,QuickBrand 15,2166.00,1
+P0430,Shampoo 0430,Beauty,QuickBrand 03,1522.00,1
+P0431,Moisturizer 0431,Beauty,QuickBrand 14,1794.00,1
+P0432,Coffee 0432,Grocery,QuickBrand 03,2402.00,1
+P0433,Storage Box 0433,Home,QuickBrand 02,885.00,1
+P0434,Rice 0434,Grocery,QuickBrand 01,1817.00,1
+P0435,Cookware 0435,Home,QuickBrand 15,2394.00,1
+P0436,Backpack 0436,Fashion,QuickBrand 07,1687.00,1
+P0437,Dumbbell 0437,Sports,QuickBrand 07,1087.00,1
+P0438,Rice 0438,Grocery,QuickBrand 05,1002.00,1
+P0439,Power Bank 0439,Electronics,QuickBrand 07,8866.00,1
+P0440,Rice 0440,Grocery,QuickBrand 20,925.00,1
+P0441,Football 0441,Sports,QuickBrand 11,2348.00,1
+P0442,Earbuds 0442,Electronics,QuickBrand 20,8799.00,1
+P0443,Lamp 0443,Home,QuickBrand 11,1717.00,1
+P0444,Soap 0444,Beauty,QuickBrand 04,2321.00,1
+P0445,Backpack 0445,Fashion,QuickBrand 15,1272.00,1
+P0446,Keyboard 0446,Electronics,QuickBrand 18,512.00,1
+P0447,Water Bottle 0447,Sports,QuickBrand 04,1129.00,1
+P0448,Shoes 0448,Fashion,QuickBrand 06,1518.00,1
+P0449,Bedsheet 0449,Home,QuickBrand 10,135.00,1
+P0450,Power Bank 0450,Electronics,QuickBrand 09,13662.00,1
+P0451,Moisturizer 0451,Beauty,QuickBrand 18,1149.00,1
+P0452,Moisturizer 0452,Beauty,QuickBrand 15,1331.00,1
+P0453,Yoga Mat 0453,Sports,QuickBrand 01,1579.00,1
+P0454,Dumbbell 0454,Sports,QuickBrand 16,861.00,1
+P0455,Water Bottle 0455,Sports,QuickBrand 11,1081.00,1
+P0456,Coffee 0456,Grocery,QuickBrand 04,880.00,1
+P0457,Lamp 0457,Home,QuickBrand 17,2392.00,1
+P0458,Water Bottle 0458,Sports,QuickBrand 18,218.00,1
+P0459,Water Bottle 0459,Sports,QuickBrand 06,1603.00,1
+P0460,Rice 0460,Grocery,QuickBrand 04,732.00,1
+P0461,Keyboard 0461,Electronics,QuickBrand 08,957.00,1
+P0462,Dumbbell 0462,Sports,QuickBrand 09,711.00,1
+P0463,Tea 0463,Grocery,QuickBrand 06,1675.00,1
+P0464,Power Bank 0464,Electronics,QuickBrand 07,8610.00,1
+P0465,Soap 0465,Beauty,QuickBrand 17,2235.00,1
+P0466,Coffee 0466,Grocery,QuickBrand 17,2349.00,1
+P0467,Yoga Mat 0467,Sports,QuickBrand 19,2461.00,1
+P0468,Rice 0468,Grocery,QuickBrand 15,1064.00,1
+P0469,Cookware 0469,Home,QuickBrand 18,1431.00,1
+P0470,Keyboard 0470,Electronics,QuickBrand 18,13857.00,1
+P0471,Moisturizer 0471,Beauty,QuickBrand 08,1026.00,1
+P0472,Speaker 0472,Electronics,QuickBrand 12,863.00,1
+P0473,Backpack 0473,Fashion,QuickBrand 16,2033.00,1
+P0474,Water Bottle 0474,Sports,QuickBrand 18,1272.00,1
+P0475,Jacket 0475,Fashion,QuickBrand 18,1070.00,1
+P0476,Soap 0476,Beauty,QuickBrand 06,216.00,1
+P0477,Bedsheet 0477,Home,QuickBrand 17,1171.00,1
+P0478,Water Bottle 0478,Sports,QuickBrand 17,774.00,1
+P0479,Speaker 0479,Electronics,QuickBrand 18,6226.00,1
+P0480,Moisturizer 0480,Beauty,QuickBrand 16,2444.00,1
+P0481,Coffee 0481,Grocery,QuickBrand 17,1296.00,1
+P0482,Cookware 0482,Home,QuickBrand 02,1065.00,1
+P0483,Lamp 0483,Home,QuickBrand 06,2495.00,1
+P0484,Keyboard 0484,Electronics,QuickBrand 15,9976.00,1
+P0485,Coffee 0485,Grocery,QuickBrand 08,1355.00,1
+P0486,Rice 0486,Grocery,QuickBrand 08,2470.00,1
+P0487,Yoga Mat 0487,Sports,QuickBrand 02,2223.00,1
+P0488,Speaker 0488,Electronics,QuickBrand 19,4970.00,1
+P0489,Keyboard 0489,Electronics,QuickBrand 17,3964.00,1
+P0490,Tea 0490,Grocery,QuickBrand 17,1753.00,1
+P0491,Water Bottle 0491,Sports,QuickBrand 09,2260.00,1
+P0492,Backpack 0492,Fashion,QuickBrand 03,748.00,1
+P0493,Power Bank 0493,Electronics,QuickBrand 16,7524.00,1
+P0494,Jacket 0494,Fashion,QuickBrand 08,473.00,1
+P0495,Coffee 0495,Grocery,QuickBrand 16,2101.00,1
+P0496,Power Bank 0496,Electronics,QuickBrand 06,4627.00,1
+P0497,Football 0497,Sports,QuickBrand 05,2096.00,1
+P0498,Dumbbell 0498,Sports,QuickBrand 10,1318.00,1
+P0499,Yoga Mat 0499,Sports,QuickBrand 05,2139.00,1
+P0500,Moisturizer 0500,Beauty,QuickBrand 01,1800.00,1
+P0011,Shoes 0011,Fashion,QuickBrand 01,962.00,1

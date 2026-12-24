@@ -1,0 +1,3 @@
+product_id,product_name,category,brand,list_price,active_flag,_corrupt_record,rejection_reason,raw_record_json
+P0008,Rice 0008,Grocery,QuickBrand 17,-1,1,,INVALID_PRICE,"{\"product_id\":\"P0008\",\"product_name\":\"Rice 0008\",\"category\":\"Grocery\",\"brand\":\"QuickBrand 17\",\"list_price\":\"-1\",\"active_flag\":\"1\"}"
+P0011,Shoes 0011,Fashion,QuickBrand 01,962.00,1,,DUPLICATE_KEY,"{\"product_id\":\"P0011\",\"product_name\":\"Shoes 0011\",\"category\":\"Fashion\",\"brand\":\"QuickBrand 01\",\"list_price\":\"962.00\",\"active_flag\":\"1\"}"

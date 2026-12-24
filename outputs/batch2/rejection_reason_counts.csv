@@ -1,0 +1,6 @@
+dataset,rule_id,rejected_rows_with_rule
+customers,DUPLICATE_KEY,1
+customers,INVALID_DATE,1
+products,INVALID_PRICE,1
+products,DUPLICATE_KEY,1
+orders,INVALID_PRODUCT_ID,8
