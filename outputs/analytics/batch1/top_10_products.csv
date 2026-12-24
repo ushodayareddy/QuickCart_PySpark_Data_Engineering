@@ -1,0 +1,61 @@
+category,product_id,product_name,total_spend,rank
+Beauty,P0387,Sunscreen 0387,977576.50,1
+Beauty,P0157,Shampoo 0157,938170.80,2
+Beauty,P0077,Shampoo 0077,914124.45,3
+Beauty,P0444,Soap 0444,901244.30,4
+Beauty,P0332,Moisturizer 0332,900525.15,5
+Beauty,P0167,Shampoo 0167,876807.60,6
+Beauty,P0288,Sunscreen 0288,849555.00,7
+Beauty,P0185,Shampoo 0185,844223.00,8
+Beauty,P0394,Shampoo 0394,837940.20,9
+Beauty,P0067,Sunscreen 0067,833210.40,10
+Electronics,P0002,Power Bank 0002,6067202.50,1
+Electronics,P0036,Earbuds 0036,5504228.10,2
+Electronics,P0404,Speaker 0404,5479938.75,3
+Electronics,P0286,Earbuds 0286,5398233.40,4
+Electronics,P0187,Power Bank 0187,5327632.05,5
+Electronics,P0290,Speaker 0290,4994705.70,6
+Electronics,P0088,Earbuds 0088,4993992.50,7
+Electronics,P0260,Power Bank 0260,4874590.05,8
+Electronics,P0230,Speaker 0230,4866318.90,9
+Electronics,P0102,Earbuds 0102,4825085.30,10
+Fashion,P0362,Backpack 0362,983702.40,1
+Fashion,P0293,T-shirt 0293,888024.20,2
+Fashion,P0191,T-shirt 0191,881532.40,3
+Fashion,P0078,T-shirt 0078,868223.55,4
+Fashion,P0234,Shoes 0234,848650.25,5
+Fashion,P0151,T-shirt 0151,840021.00,6
+Fashion,P0473,Backpack 0473,798359.10,7
+Fashion,P0249,Jacket 0249,782838.60,8
+Fashion,P0174,T-shirt 0174,782034.00,9
+Fashion,P0131,Backpack 0131,776938.50,10
+Grocery,P0486,Rice 0486,958977.50,1
+Grocery,P0106,Tea 0106,941660.00,2
+Grocery,P0170,Coffee 0170,929471.80,3
+Grocery,P0220,Rice 0220,929134.80,4
+Grocery,P0382,Coffee 0382,927270.75,5
+Grocery,P0432,Coffee 0432,896306.30,6
+Grocery,P0144,Coffee 0144,882980.00,7
+Grocery,P0065,Rice 0065,866980.45,8
+Grocery,P0093,Tea 0093,856332.00,9
+Grocery,P0368,Tea 0368,844830.00,10
+Home,P0052,Cookware 0052,924898.80,1
+Home,P0457,Lamp 0457,894847.20,2
+Home,P0435,Cookware 0435,893081.70,3
+Home,P0096,Lamp 0096,882998.55,4
+Home,P0140,Bedsheet 0140,862296.30,5
+Home,P0327,Cookware 0327,847957.00,6
+Home,P0125,Storage Box 0125,845486.80,7
+Home,P0003,Bedsheet 0003,836531.60,8
+Home,P0483,Lamp 0483,835201.25,9
+Home,P0357,Cookware 0357,797986.80,10
+Sports,P0487,Yoga Mat 0487,965560.05,1
+Sports,P0392,Yoga Mat 0392,928742.40,2
+Sports,P0441,Football 0441,927929.60,3
+Sports,P0401,Water Bottle 0401,927711.70,4
+Sports,P0236,Water Bottle 0236,918418.15,5
+Sports,P0171,Water Bottle 0171,891979.55,6
+Sports,P0315,Football 0315,859851.20,7
+Sports,P0390,Water Bottle 0390,822671.25,8
+Sports,P0007,Yoga Mat 0007,801859.30,9
+Sports,P0319,Yoga Mat 0319,796209.40,10

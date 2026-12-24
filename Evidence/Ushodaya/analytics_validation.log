@@ -1,0 +1,22 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/25 02:25:24 WARN Utils: Your hostname, Ks-MacBook-Pro-2.local, resolves to a loopback address: 127.0.0.1; using 192.168.0.5 instead (on interface en0)
+26/12/25 02:25:24 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 02:25:24 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 8:=============================>                             (1 + 1) / 2]                                                                                PASS: Order-line count preserved
+PASS: Net sales preserved
+PASS: duplicate_lines: 0
+PASS: unmatched_customers: 0
+PASS: unmatched_products: 0
+PASS: multiple_payments: 5296
+PASS: missing_payments: 1593
+PASS: missing_deliveries: 2026
+PASS: unmatched_payments: 27
+PASS: unmatched_deliveries: 29
+PASS: top_10_products matches independent SQL
+PASS: top_10_customers matches independent SQL
+
+ALL 12 ANALYTICS VALIDATION CHECKS PASSED

@@ -1,0 +1,44 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/25 02:02:57 WARN Utils: Your hostname, Ks-MacBook-Pro-2.local, resolves to a loopback address: 127.0.0.1; using 192.168.0.5 instead (on interface en0)
+26/12/25 02:02:57 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 02:02:57 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 15:=============================>                            (1 + 1) / 2]                                                                                [Stage 32:=============================>                            (1 + 1) / 2]                                                                                
+SOURCE COUNTS
+customers 4999
+products 499
+orders 99790
+payments 49231
+deliveries 45817
+
+T03 - ROW MULTIPLICATION
+Original rows: 99790
+Incorrect join rows: 116986
+Corrected join rows: 99790
+
+T07 - REVENUE RECONCILIATION
+Original revenue: 404727387.80
+Incorrect join revenue: 473886695.40
+Corrected join revenue: 404727387.80
+
+PASS: No row multiplication
+PASS: Revenue preserved
+PASS: Unique order-line keys
++-------------+---------+--------+---------+---------------+--------------------+
+|order_line_id|order_id |category|net_sales|payment_outcome|delivery_outcome    |
++-------------+---------+--------+---------+---------------+--------------------+
+|L100000017   |O10000007|Grocery |1448.10  |SUCCESS        |IN_TRANSIT          |
+|L100000031   |O10000013|Fashion |648.00   |PENDING        |HAS_DELIVERED_RECORD|
+|L100000035   |O10000015|Grocery |4013.70  |SUCCESS        |HAS_DELIVERED_RECORD|
+|L100000048   |O10000021|Grocery |4129.30  |FAILED         |MISSING             |
+|L100000051   |O10000022|Home    |150000.00|SUCCESS        |HAS_DELIVERED_RECORD|
+|L100000065   |O10000027|Sports  |1474.00  |SUCCESS        |IN_TRANSIT          |
+|L100000068   |O10000028|Beauty  |9298.60  |SUCCESS        |HAS_DELIVERED_RECORD|
+|L100000078   |O10000032|Fashion |1696.60  |SUCCESS        |HAS_DELIVERED_RECORD|
+|L100000083   |O10000034|Beauty  |2205.00  |PENDING        |HAS_DELIVERED_RECORD|
+|L100000084   |O10000034|Fashion |6072.00  |PENDING        |HAS_DELIVERED_RECORD|
++-------------+---------+--------+---------+---------------+--------------------+
+only showing top 10 rows

@@ -1,0 +1,4 @@
+payment_status,payment_records,attempt_amount
+SUCCESS,40390,360198844.70
+PENDING,2189,19070104.80
+FAILED,6652,58531075.40

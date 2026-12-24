@@ -1,0 +1,250 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/12/25 02:07:40 WARN Utils: Your hostname, Ks-MacBook-Pro-2.local, resolves to a loopback address: 127.0.0.1; using 192.168.0.5 instead (on interface en0)
+26/12/25 02:07:40 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 02:07:41 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+[Stage 8:=============================>                             (1 + 1) / 2]                                                                                Integrated fact rows: 99790
+PASS: daily_revenue revenue = 404727387.80
+PASS: monthly_revenue revenue = 404727387.80
+PASS: category_revenue revenue = 404727387.80
+PASS: channel_revenue revenue = 404727387.80
+
+MISSION 4 AND MISSION 5 OUTPUTS
+
+REPORT: daily_revenue
++----------+----------+
+|order_date|net_sales |
++----------+----------+
+|2026-10-01|5313720.85|
+|2026-10-02|4551525.00|
+|2026-10-03|4934284.00|
+|2026-10-04|4656858.85|
+|2026-10-05|5294479.40|
+|2026-10-06|5465317.15|
+|2026-10-07|5319936.60|
+|2026-10-08|4714846.40|
+|2026-10-09|5139333.35|
+|2026-10-10|5169171.45|
++----------+----------+
+only showing top 10 rows
+
+REPORT: monthly_revenue
++-----------+------------+
+|order_month|net_sales   |
++-----------+------------+
+|2026-10    |154856694.60|
+|2026-11    |149845872.65|
+|2026-12    |100024820.55|
++-----------+------------+
+
+
+REPORT: category_revenue
++-----------+------------+
+|category   |net_sales   |
++-----------+------------+
+|Electronics|201595270.70|
+|Beauty     |48233359.25 |
+|Grocery    |43427599.50 |
+|Sports     |40854829.50 |
+|Fashion    |35420609.15 |
+|Home       |35195719.70 |
++-----------+------------+
+
+
+REPORT: channel_revenue
++----------+------------+
+|channel   |net_sales   |
++----------+------------+
+|WEBSITE   |178514360.35|
+|MOBILE_APP|226213027.45|
++----------+------------+
+
+
+REPORT: customer_lifetime_spend
++-----------+--------------+-------------+-----------+-----------+-----------------+---------------+
+|customer_id|customer_name |customer_city|order_count|total_spend|latest_order_date|repeat_customer|
++-----------+--------------+-------------+-----------+-----------+-----------------+---------------+
+|C02973     |Customer 02973|Delhi        |11         |77590.05   |2026-12-18       |true           |
+|C04039     |Customer 04039|Pune         |8          |41133.55   |2026-12-20       |true           |
+|C04430     |Customer 04430|Pune         |12         |83813.30   |2026-12-10       |true           |
+|C03486     |Customer 03486|Ahmedabad    |8          |77075.35   |2026-12-20       |true           |
+|C03794     |Customer 03794|Ahmedabad    |11         |66750.15   |2026-12-17       |true           |
+|C00601     |Customer 00601|Ahmedabad    |8          |55556.90   |2026-12-03       |true           |
+|C03505     |Customer 03505|Mumbai       |13         |116716.45  |2026-12-20       |true           |
+|C02187     |Customer 02187|Bengaluru    |10         |69928.25   |2026-12-17       |true           |
+|C00243     |Customer 00243|Hyderabad    |7          |56878.60   |2026-11-26       |true           |
+|C03452     |Customer 03452|Delhi        |13         |111368.75  |2026-12-20       |true           |
++-----------+--------------+-------------+-----------+-----------+-----------------+---------------+
+only showing top 10 rows
+
+REPORT: top_10_products
++--------+----------+----------------+-----------+----+
+|category|product_id|product_name    |total_spend|rank|
++--------+----------+----------------+-----------+----+
+|Beauty  |P0387     |Sunscreen 0387  |977576.50  |1   |
+|Beauty  |P0157     |Shampoo 0157    |938170.80  |2   |
+|Beauty  |P0077     |Shampoo 0077    |914124.45  |3   |
+|Beauty  |P0444     |Soap 0444       |901244.30  |4   |
+|Beauty  |P0332     |Moisturizer 0332|900525.15  |5   |
+|Beauty  |P0167     |Shampoo 0167    |876807.60  |6   |
+|Beauty  |P0288     |Sunscreen 0288  |849555.00  |7   |
+|Beauty  |P0185     |Shampoo 0185    |844223.00  |8   |
+|Beauty  |P0394     |Shampoo 0394    |837940.20  |9   |
+|Beauty  |P0067     |Sunscreen 0067  |833210.40  |10  |
++--------+----------+----------------+-----------+----+
+only showing top 10 rows
+
+REPORT: top_10_customers
++-----------+--------------+-------------+-----------+-----------+-----------------+---------------+----+
+|customer_id|customer_name |customer_city|order_count|total_spend|latest_order_date|repeat_customer|rank|
++-----------+--------------+-------------+-----------+-----------+-----------------+---------------+----+
+|C00174     |Customer 00174|Ahmedabad    |17         |251959.10  |2026-12-01       |true           |1   |
+|C03242     |Customer 03242|Ahmedabad    |12         |225663.40  |2026-12-15       |true           |2   |
+|C00170     |Customer 00170|Ahmedabad    |13         |223981.80  |2026-12-13       |true           |3   |
+|C03512     |Customer 03512|Ahmedabad    |13         |222823.50  |2026-12-14       |true           |4   |
+|C01431     |Customer 01431|Ahmedabad    |11         |222315.55  |2026-12-20       |true           |5   |
+|C01721     |Customer 01721|Ahmedabad    |18         |206196.85  |2026-12-10       |true           |6   |
+|C03032     |Customer 03032|Ahmedabad    |11         |203691.00  |2026-12-10       |true           |7   |
+|C03214     |Customer 03214|Ahmedabad    |18         |203371.70  |2026-12-18       |true           |8   |
+|C00809     |Customer 00809|Ahmedabad    |15         |201570.85  |2026-12-05       |true           |9   |
+|C01209     |Customer 01209|Ahmedabad    |18         |188550.25  |2026-12-15       |true           |10  |
++-----------+--------------+-------------+-----------+-----------+-----------------+---------------+----+
+only showing top 10 rows
+
+REPORT: running_daily_revenue
++----------+----------+---------------+
+|order_date|net_sales |running_revenue|
++----------+----------+---------------+
+|2026-10-01|5313720.85|5313720.85     |
+|2026-10-02|4551525.00|9865245.85     |
+|2026-10-03|4934284.00|14799529.85    |
+|2026-10-04|4656858.85|19456388.70    |
+|2026-10-05|5294479.40|24750868.10    |
+|2026-10-06|5465317.15|30216185.25    |
+|2026-10-07|5319936.60|35536121.85    |
+|2026-10-08|4714846.40|40250968.25    |
+|2026-10-09|5139333.35|45390301.60    |
+|2026-10-10|5169171.45|50559473.05    |
++----------+----------+---------------+
+only showing top 10 rows
+
+REPORT: latest_customer_orders
++-----------+---------+----------+----+
+|customer_id|order_id |order_date|rank|
++-----------+---------+----------+----+
+|C00001     |O10019312|2026-12-12|1   |
+|C00002     |O10032673|2026-12-20|1   |
+|C00003     |O10006589|2026-12-09|1   |
+|C00005     |O10027642|2026-12-19|1   |
+|C00006     |O10023128|2026-12-19|1   |
+|C00007     |O10035455|2026-12-09|1   |
+|C00008     |O10006051|2026-12-13|1   |
+|C00009     |O10040799|2026-12-15|1   |
+|C00010     |O10026742|2026-12-19|1   |
+|C00011     |O10007021|2026-12-09|1   |
++-----------+---------+----------+----+
+only showing top 10 rows
+
+REPORT: payment_status_summary
++--------------+---------------+--------------+
+|payment_status|payment_records|attempt_amount|
++--------------+---------------+--------------+
+|SUCCESS       |40390          |360198844.70  |
+|PENDING       |2189           |19070104.80   |
+|FAILED        |6652           |58531075.40   |
++--------------+---------------+--------------+
+
+
+REPORT: delivery_status_summary
++---------------+-----+
+|delivery_status|count|
++---------------+-----+
+|DELIVERED      |34778|
+|IN_TRANSIT     |7463 |
+|PENDING        |3576 |
++---------------+-----+
+
+
+REPORT: delivery_duration
++---------------+--------------------+--------+--------+--------+
+|courier_partner|completed_deliveries|avg_days|min_days|max_days|
++---------------+--------------------+--------+--------+--------+
+|ParcelGo       |11397               |4.02    |1       |7       |
+|Swift Logistics|11677               |3.98    |1       |7       |
+|QuickShip      |11704               |4.02    |1       |7       |
++---------------+--------------------+--------+--------+--------+
+
+
+REPORT: missing_payments
++---------+
+|order_id |
++---------+
+|O10000110|
+|O10000140|
+|O10000954|
+|O10002296|
+|O10003501|
+|O10004951|
+|O10005385|
+|O10005569|
+|O10005598|
+|O10006285|
++---------+
+only showing top 10 rows
+
+REPORT: missing_deliveries
++---------+
+|order_id |
++---------+
+|O10000088|
+|O10001078|
+|O10002247|
+|O10003190|
+|O10003364|
+|O10003936|
+|O10004738|
+|O10004787|
+|O10005520|
+|O10005598|
++---------+
+only showing top 10 rows
+
+REPORT: unmatched_payments
++---------+------------+------------+--------------+--------------+--------------+
+|order_id |payment_id  |payment_date|payment_method|payment_amount|payment_status|
++---------+------------+------------+--------------+--------------+--------------+
+|O10000044|PAY100000046|2026-11-21  |NET_BANKING   |7511.55       |SUCCESS       |
+|O10006146|PAY100006618|2026-12-10  |NET_BANKING   |4565.35       |FAILED        |
+|O10011145|PAY100012026|2026-10-04  |COD           |2472.00       |SUCCESS       |
+|O10016580|PAY100017908|2026-11-05  |UPI           |2472.00       |SUCCESS       |
+|O10021228|PAY100022917|2026-11-11  |NET_BANKING   |7017.00       |SUCCESS       |
+|O10023100|PAY100024956|2026-12-15  |CARD          |9888.00       |SUCCESS       |
+|O10042525|PAY100045971|2026-11-14  |UPI           |2348.40       |SUCCESS       |
+|O10000003|PAY100000003|2026-10-22  |CARD          |7574.20       |SUCCESS       |
+|O10008598|PAY100009255|2026-11-17  |COD           |2818.75       |SUCCESS       |
+|O10030433|PAY100032885|2026-10-03  |COD           |6524.00       |SUCCESS       |
++---------+------------+------------+--------------+--------------+--------------+
+only showing top 10 rows
+
+REPORT: unmatched_deliveries
++---------+------------+-------------+-------------+---------------+---------------+
+|order_id |delivery_id |dispatch_date|delivery_date|delivery_status|courier_partner|
++---------+------------+-------------+-------------+---------------+---------------+
+|O10004656|DEL100004714|NULL         |NULL         |PENDING        |Swift Logistics|
+|O10008598|DEL100008677|2026-11-18   |2026-11-20   |DELIVERED      |ParcelGo       |
+|O10028450|DEL100028650|2026-12-05   |NULL         |IN_TRANSIT     |Swift Logistics|
+|O10035857|DEL100036102|2026-12-05   |2026-12-06   |DELIVERED      |Swift Logistics|
+|O10037332|DEL100037593|2026-12-09   |2026-12-14   |DELIVERED      |Swift Logistics|
+|O10002475|DEL100002519|2026-10-30   |2026-11-05   |DELIVERED      |ParcelGo       |
+|O10016580|DEL100016677|2026-11-06   |2026-11-13   |DELIVERED      |QuickShip      |
+|O10032012|DEL100032220|2026-11-16   |2026-11-20   |DELIVERED      |QuickShip      |
+|O10006146|DEL100006223|2026-12-11   |2026-12-12   |DELIVERED      |QuickShip      |
+|O10042525|DEL100042785|2026-11-15   |NULL         |IN_TRANSIT     |Swift Logistics|
++---------+------------+-------------+-------------+---------------+---------------+
+only showing top 10 rows
+
+PASS: All 16 analytics reports exported
+PASS: Revenue aggregations reconciled
