@@ -1,0 +1,36 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/24 16:47:19 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/24 16:47:20 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 7b:fa:f8:03:3a:bb:44:01
+[Stage 0:>                                                          (0 + 2) / 2][Stage 0:=============================>                             (1 + 1) / 2][Stage 2:>                                                          (0 + 2) / 2]                                                                                +--------------------+---------------+------------+---------------+------------+
+|accepted_order_lines|distinct_orders|gross_amount|discount_amount|net_sales   |
++--------------------+---------------+------------+---------------+------------+
+|99790               |45501          |430224866.00|25497478.20    |404727387.80|
++--------------------+---------------+------------+---------------+------------+
+
+[Stage 6:=============================>                             (1 + 1) / 2]                                                                                PASS: Spark SQL control totals match the independently tested handoff.
+PASS: duplicate accepted line IDs = 0
+PASS: unmatched customer IDs = 0
+PASS: unmatched product IDs = 0
++-----------------------------+
+|orders_with_multiple_payments|
++-----------------------------+
+|                         5296|
++-----------------------------+
+
+PASS: accepted CSVs loaded with explicit date, decimal and integer schemas.
+root
+ |-- order_line_id: string (nullable = true)
+ |-- order_id: string (nullable = true)
+ |-- order_date: date (nullable = true)
+ |-- customer_id: string (nullable = true)
+ |-- product_id: string (nullable = true)
+ |-- quantity: integer (nullable = true)
+ |-- unit_price: decimal(18,2) (nullable = true)
+ |-- discount: decimal(18,2) (nullable = true)
+ |-- channel: string (nullable = true)
+ |-- city: string (nullable = true)
+ |-- order_status: string (nullable = true)
+

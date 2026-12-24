@@ -1,0 +1,24 @@
+{
+  "exact_duplicate_line": "L100000021",
+  "conflicting_order": "O10000044",
+  "high_value_line": "L100000051",
+  "duplicate_payment_ref": "PAY100000011",
+  "conflicting_payment_ref": "PAY100000012",
+  "batch2_replayed_line": "L100000501",
+  "batch2_replayed_order_date": "2026-12-19",
+  "seed": 20261225,
+  "baseline_row_counts": {
+    "customers": 5001,
+    "products": 501,
+    "orders": 100001,
+    "payments": 49236,
+    "deliveries": 45819
+  },
+  "batch2_row_counts": {
+    "customers": 5001,
+    "products": 501,
+    "orders": 4001,
+    "payments": 1942,
+    "deliveries": 1827
+  }
+}

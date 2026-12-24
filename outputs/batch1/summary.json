@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "source": "input",
+  "counts": [
+    {
+      "dataset": "customers",
+      "source_rows": 5001,
+      "accepted_rows": 4999,
+      "rejected_rows": 2,
+      "valid_pct": 99.96
+    },
+    {
+      "dataset": "products",
+      "source_rows": 501,
+      "accepted_rows": 499,
+      "rejected_rows": 2,
+      "valid_pct": 99.6008
+    },
+    {
+      "dataset": "orders",
+      "source_rows": 100001,
+      "accepted_rows": 99790,
+      "rejected_rows": 211,
+      "valid_pct": 99.789
+    },
+    {
+      "dataset": "payments",
+      "source_rows": 49236,
+      "accepted_rows": 49231,
+      "rejected_rows": 5,
+      "valid_pct": 99.9898
+    },
+    {
+      "dataset": "deliveries",
+      "source_rows": 45819,
+      "accepted_rows": 45817,
+      "rejected_rows": 2,
+      "valid_pct": 99.9956
+    }
+  ],
+  "pre_integration_sales_control": {
+    "accepted_order_lines": 99790,
+    "distinct_orders": 45501,
+    "gross_amount": "430224866.00",
+    "discount_amount": "25497478.20",
+    "net_sales": "404727387.80"
+  },
+  "execution_seconds": 69.56,
+  "quality_scope": "Valid sales control is based on accepted order-line facts only. Payment and delivery linkage is separate."
+}

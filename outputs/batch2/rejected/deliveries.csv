@@ -1,0 +1,1 @@
+delivery_id,order_id,dispatch_date,delivery_date,delivery_status,courier_partner,_corrupt_record,rejection_reason,raw_record_json

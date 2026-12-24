@@ -1,0 +1,3 @@
+customer_id,customer_name,email,city,customer_segment,registration_date,_corrupt_record,rejection_reason,raw_record_json
+C00011,Customer 00011,customer00011@example.org,Pune,REGULAR,2023-01-07,,DUPLICATE_KEY,"{\"customer_id\":\"C00011\",\"customer_name\":\"Customer 00011\",\"email\":\"customer00011@example.org\",\"city\":\"Pune\",\"customer_segment\":\"REGULAR\",\"registration_date\":\"2023-01-07\"}"
+C00004,Customer 00004,customer00004@example.org,Pune,REGULAR,not-a-date,,INVALID_DATE,"{\"customer_id\":\"C00004\",\"customer_name\":\"Customer 00004\",\"email\":\"customer00004@example.org\",\"city\":\"Pune\",\"customer_segment\":\"REGULAR\",\"registration_date\":\"not-a-date\"}"

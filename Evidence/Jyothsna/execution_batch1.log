@@ -1,0 +1,70 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/24 16:44:09 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/24 16:44:09 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: a1:bf:e9:83:73:1c:44:91
+Spark version: 4.0.1
+[Stage 0:>                                                          (0 + 1) / 1][Stage 1:===========================================================(1 + 0) / 1]                                                                                PROFILE customers: source=5001, malformed CSV=0, missing={'customer_id': 0, 'customer_name': 0, 'email': 0, 'city': 0, 'customer_segment': 0, 'registration_date': 0}
+RAW SCHEMA customers: struct<customer_id:string,customer_name:string,email:string,city:string,customer_segment:string,registration_date:string,_corrupt_record:string>
+PROFILE products: source=501, malformed CSV=0, missing={'product_id': 0, 'product_name': 0, 'category': 0, 'brand': 0, 'list_price': 0, 'active_flag': 0}
+RAW SCHEMA products: struct<product_id:string,product_name:string,category:string,brand:string,list_price:string,active_flag:string,_corrupt_record:string>
+[Stage 8:>                                                          (0 + 2) / 2][Stage 8:=============================>                             (1 + 1) / 2]                                                                                PROFILE orders: source=100001, malformed CSV=0, missing={'order_line_id': 0, 'order_id': 0, 'order_date': 0, 'customer_id': 1, 'product_id': 0, 'quantity': 0, 'unit_price': 0, 'discount': 0, 'channel': 0, 'city': 0, 'order_status': 0}
+RAW SCHEMA orders: struct<order_line_id:string,order_id:string,order_date:string,customer_id:string,product_id:string,quantity:string,unit_price:string,discount:string,channel:string,city:string,order_status:string,_corrupt_record:string>
+PROFILE payments: source=49236, malformed CSV=0, missing={'payment_id': 0, 'order_id': 0, 'payment_date': 0, 'payment_method': 0, 'payment_amount': 0, 'payment_status': 0}
+RAW SCHEMA payments: struct<payment_id:string,order_id:string,payment_date:string,payment_method:string,payment_amount:string,payment_status:string,_corrupt_record:string>
+PROFILE deliveries: source=45819, malformed CSV=0, missing={'delivery_id': 0, 'order_id': 0, 'dispatch_date': 3576, 'delivery_date': 11040, 'delivery_status': 0, 'courier_partner': 0}
+RAW SCHEMA deliveries: struct<delivery_id:string,order_id:string,dispatch_date:string,delivery_date:string,delivery_status:string,courier_partner:string,_corrupt_record:string>
+[Stage 20:>                                                         (0 + 1) / 1][Stage 22:>                                                         (0 + 2) / 8][Stage 22:=============================>                            (4 + 2) / 8][Stage 22:===========================================>              (6 + 2) / 8]                                                                                RECONCILE customers: 5001 = 4999 accepted + 2 rejected; no duplicate accepted keys
+CLEAN SCHEMA customers: struct<customer_id:string,customer_name:string,email:string,city:string,customer_segment:string,registration_date:date>
+[Stage 39:>                                                         (0 + 1) / 1]                                                                                RECONCILE products: 501 = 499 accepted + 2 rejected; no duplicate accepted keys
+CLEAN SCHEMA products: struct<product_id:string,product_name:string,category:string,brand:string,list_price:decimal(18,2),active_flag:int>
+[Stage 69:>                 (0 + 2) / 2][Stage 71:>                 (0 + 0) / 1][Stage 69:=========>        (1 + 1) / 2][Stage 71:>                 (0 + 1) / 1][Stage 69:=============================>                            (1 + 1) / 2]                                                                                [Stage 76:>                                                         (0 + 2) / 8][Stage 76:=======>                                                  (1 + 2) / 8][Stage 76:==============>                                           (2 + 2) / 8][Stage 76:=============================>                            (4 + 2) / 8][Stage 76:====================================>                     (5 + 2) / 8][Stage 76:===========================================>              (6 + 2) / 8]                                                                                [Stage 83:====================================>                     (5 + 3) / 8]                                                                                RECONCILE orders: 100001 = 99790 accepted + 211 rejected; no duplicate accepted keys
+CLEAN SCHEMA orders: struct<order_line_id:string,order_id:string,order_date:date,customer_id:string,product_id:string,quantity:int,unit_price:decimal(18,2),discount:decimal(18,2),channel:string,city:string,order_status:string>
+[Stage 88:==============>                                           (2 + 3) / 8][Stage 88:====================================>                     (5 + 2) / 8]                                                                                [Stage 93:>                                                         (0 + 1) / 1]                                                                                [Stage 96:>                                                         (0 + 1) / 1][Stage 98:>                                                         (0 + 2) / 8][Stage 98:=======>                                                  (1 + 2) / 8][Stage 98:==============>                                           (2 + 2) / 8][Stage 98:=====================>                                    (3 + 2) / 8][Stage 98:====================================>                     (5 + 2) / 8][Stage 98:===========================================>              (6 + 2) / 8][Stage 98:==================================================>       (7 + 1) / 8]                                                                                RECONCILE payments: 49236 = 49231 accepted + 5 rejected; no duplicate accepted keys
+CLEAN SCHEMA payments: struct<payment_id:string,order_id:string,payment_date:date,payment_method:string,payment_amount:decimal(18,2),payment_status:string>
+[Stage 120:=====================>                                   (3 + 2) / 8][Stage 120:=================================================>       (7 + 1) / 8]                                                                                RECONCILE deliveries: 45819 = 45817 accepted + 2 rejected; no duplicate accepted keys
+CLEAN SCHEMA deliveries: struct<delivery_id:string,order_id:string,dispatch_date:date,delivery_date:date,delivery_status:string,courier_partner:string>
+[Stage 140:>                                                        (0 + 1) / 1]                                                                                
+T06 - NONBLANK RAW VALUES THAT FAILED CONVERSION (before / accepted after)
++----------+-----------------+--------------------------+-------------------------+---------------------------------+
+|dataset   |field            |conversion_failures_before|conversion_failures_after|accepted_nulls_including_optional|
++----------+-----------------+--------------------------+-------------------------+---------------------------------+
+|customers |registration_date|1                         |0                        |0                                |
+|deliveries|delivery_date    |0                         |0                        |11039                            |
+|deliveries|dispatch_date    |1                         |0                        |3576                             |
+|orders    |discount         |0                         |0                        |0                                |
+|orders    |order_date       |1                         |0                        |0                                |
+|orders    |quantity         |1                         |0                        |0                                |
+|orders    |unit_price       |1                         |0                        |0                                |
+|payments  |payment_amount   |1                         |0                        |0                                |
+|payments  |payment_date     |1                         |0                        |0                                |
+|products  |list_price       |0                         |0                        |0                                |
++----------+-----------------+--------------------------+-------------------------+---------------------------------+
+
+[Stage 151:================>                                      (17 + 2) / 56][Stage 151:============================>                          (29 + 2) / 56][Stage 151:=============================================>         (46 + 2) / 56][Stage 151:===================================================>   (52 + 2) / 56]                                                                                
+A6 - ADVANCED DATA QUALITY (distinct record keys, not total rejected rows)
++----------+-------+--------+--------------------+
+|dataset   |rule_id|severity|distinct_record_keys|
++----------+-------+--------+--------------------+
+|payments  |A6_01  |WARNING |2                   |
+|orders    |A6_02  |ERROR   |2                   |
+|orders    |A6_03  |WARNING |235                 |
+|deliveries|A6_04  |ERROR   |1                   |
++----------+-------+--------+--------------------+
+
+[Stage 229:=> (3 + 2) / 8][Stage 231:>  (0 + 0) / 8][Stage 232:>  (0 + 0) / 8][Stage 232:=> (4 + 2) / 8][Stage 233:>  (0 + 0) / 8][Stage 234:>  (0 + 0) / 8][Stage 234:>                (0 + 2) / 8][Stage 236:>                (0 + 0) / 1][Stage 236:>                                                        (0 + 1) / 1]                                                                                
+ORDER-LEVEL LINK EXCEPTIONS (retained for downstream reconciliation)
+[Stage 255:=================================================>       (7 + 1) / 8][Stage 259:==>(6 + 2) / 8][Stage 260:>  (0 + 0) / 8][Stage 261:>  (0 + 0) / 8][Stage 262:>                                                        (0 + 2) / 8][Stage 264:>                (0 + 1) / 1][Stage 266:>                (0 + 1) / 1]                                                                                +--------------------+-----+
+|exception_type      |count|
++--------------------+-----+
+|MISSING_DELIVERIES  |2026 |
+|MISSING_PAYMENTS    |1593 |
+|UNMATCHED_DELIVERIES|29   |
+|UNMATCHED_PAYMENTS  |27   |
++--------------------+-----+
+
+
+PRE-INTEGRATION CONTROL TOTAL: {"accepted_order_lines": 99790, "distinct_orders": 45501, "gross_amount": "430224866.00", "discount_amount": "25497478.20", "net_sales": "404727387.80"}
+PASS: source-to-clean/rejected reconciliation; business-key uniqueness; T06 clean conversion check. 69.56s
+OUTPUT: /workspace/scratch/488e4d7c2171/day5_jyo/outputs/batch1

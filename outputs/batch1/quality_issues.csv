@@ -1,0 +1,460 @@
+rule_id,record_key,severity,reason,dataset
+INVALID_DATE,C00004,ERROR,Malformed or missing required date,customers
+INVALID_DATE,PAY100000001,ERROR,Malformed or missing required date,payments
+INVALID_QUANTITY,L100000001,ERROR,Quantity is not a positive integer,orders
+INVALID_CUSTOMER_ID,L100000005,ERROR,Customer absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100010323,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100018162,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100026116,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100042911,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100081742,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100034718,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100041326,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100045463,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100088200,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100092571,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100000525,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100038606,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100064271,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100010324,ERROR,Customer absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100019043,ERROR,Customer absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100082090,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100006754,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100080374,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100096243,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100005351,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100008634,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100016408,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100056987,ERROR,Product absent from accepted master,orders
+INVALID_DATE,L100000002,ERROR,Malformed or missing required date,orders
+INVALID_PRODUCT_ID,L100034892,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100073980,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100096855,ERROR,Product absent from accepted master,orders
+A6_03,L100021372,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100053386,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100069742,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100091226,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100098842,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100027594,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100053815,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100082815,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100019172,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100058132,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100091368,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100096508,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100096741,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100017130,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100025387,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100028976,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100060210,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100039455,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100048171,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100094057,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100013034,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100017409,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100037719,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100051112,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100056194,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100070840,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+DUPLICATE_KEY,PAY100000011,ERROR,Extra exact duplicate row,payments
+A6_01,PAY100000011,WARNING,Repeated payment reference (review payment reference history),payments
+A6_04,DEL100000001,ERROR,Delivery date earlier than dispatch date,deliveries
+INVALID_PRODUCT_ID,L100007947,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100011635,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100082565,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100089789,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100001292,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100036633,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100051185,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100026271,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100066824,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100084722,ERROR,Product absent from accepted master,orders
+INVALID_CHANNEL,L100000009,ERROR,Unexpected channel,orders
+INVALID_PRODUCT_ID,L100039363,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100043987,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100054677,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100080259,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100000336,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100092568,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100051827,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100087370,ERROR,Customer absent from accepted master,orders
+INVALID_DISCOUNT,L100000004,ERROR,Discount must be between zero and gross amount,orders
+A6_03,L100035228,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100052651,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100073718,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100084507,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100091959,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100057154,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100099253,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100055042,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100063059,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100072004,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100095433,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100014504,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100062323,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100072177,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100011714,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100030885,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100073550,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100004057,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100071979,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100078413,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100089742,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100024447,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100059214,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100079139,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100089855,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRICE,P0008,ERROR,Price must be greater than zero,products
+DUPLICATE_KEY,P0011,ERROR,Extra exact duplicate row,products
+INVALID_DATE,DEL100000002,ERROR,Malformed or missing required date,deliveries
+INVALID_PRODUCT_ID,L100060787,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100069641,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100072716,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100093517,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100069399,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100090457,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100021534,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100024698,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100007506,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100010325,ERROR,Customer absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100013594,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100050808,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100073288,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100084707,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100091330,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100000561,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100065023,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100070422,ERROR,Product absent from accepted master,orders
+INVALID_PRICE,L100000003,ERROR,Price must be greater than zero,orders
+INVALID_PRODUCT_ID,L100032534,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100036367,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100090120,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100092569,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100096407,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100027030,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100041203,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100091233,ERROR,Product absent from accepted master,orders
+A6_03,L100003409,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100010308,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100043828,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100067843,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100071246,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018773,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100031771,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100046426,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100074779,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100076885,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100009875,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100013926,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100021157,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100042805,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100045890,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100068740,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100014801,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100052852,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100065965,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100024418,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100051703,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100087272,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100092685,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100012301,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100030486,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100068398,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100098941,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100051744,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100054342,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100069182,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100069500,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100073560,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100076470,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100025982,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100034597,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100083261,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100090048,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+CONFLICTING_DUPLICATE_KEY,PAY100000012,ERROR,Conflicting records for the same business key,payments
+A6_01,PAY100000012,WARNING,Repeated payment reference (review payment reference history),payments
+INVALID_CUSTOMER_ID,L100013593,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100043396,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100019667,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100024431,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100040693,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100054354,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100062673,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100071836,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100086653,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100005729,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100026696,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100098764,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100022675,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100046402,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100074895,ERROR,Product absent from accepted master,orders
+A6_02,L100000103,ERROR,Conflicting order statuses for the same order,orders
+INVALID_PRODUCT_ID,L100066864,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100083572,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100008161,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100047682,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100092570,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100000158,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100006836,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100030771,ERROR,Product absent from accepted master,orders
+A6_03,L100002972,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100023977,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100068350,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100005359,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100040017,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100048824,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100080897,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100089090,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100090635,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100014966,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100074138,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100087549,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100017919,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100038375,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100055106,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100067292,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100072876,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100055575,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100057191,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100078144,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100084240,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100089059,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100004803,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100009082,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100029694,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100035582,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100098654,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100000011,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100041086,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100041374,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100004163,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018525,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018572,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100045248,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100083447,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L100030005,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100031122,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100066417,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100077537,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100087186,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100008332,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100034974,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100032095,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100036615,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100036818,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100043722,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100046810,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100060745,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100072553,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100074796,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100099156,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100039149,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100046490,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100001554,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100057184,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100070011,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100040467,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100043872,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100016684,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100018801,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100059519,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100087369,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100097529,ERROR,Product absent from accepted master,orders
+DUPLICATE_KEY,L100000021,ERROR,Extra exact duplicate row,orders
+INVALID_PRODUCT_ID,L100077599,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100098793,ERROR,Product absent from accepted master,orders
+A6_03,L100000051,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100026062,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100028495,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100070187,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100017507,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100035294,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100060297,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100027396,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100041161,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100078323,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100097527,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100021830,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100032144,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100058332,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100071780,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100030871,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100039549,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100047476,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100075411,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100091138,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018579,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100041592,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100085814,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100028113,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100044798,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100063581,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100009445,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100010756,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100032937,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100038167,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+DUPLICATE_KEY,C00011,ERROR,Extra exact duplicate row,customers
+INVALID_PAYMENT_AMOUNT,PAY100000002,ERROR,Payment amount must be nonnegative,payments
+INVALID_PRODUCT_ID,L100020357,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100061962,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100063397,ERROR,Product absent from accepted master,orders
+MISSING_KEY,L100000008,ERROR,Missing required business key,orders
+INVALID_PRODUCT_ID,L100009585,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100035688,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100062849,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100078815,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100085537,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100099306,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100024411,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100078816,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100082976,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100052298,ERROR,Product absent from accepted master,orders
+INVALID_QUANTITY,L100000007,ERROR,Quantity is not a positive integer,orders
+INVALID_DISCOUNT,L100000007,ERROR,Discount must be between zero and gross amount,orders
+INVALID_PRODUCT_ID,L100073272,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100085820,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100099012,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100003748,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100036817,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100090889,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100005451,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100033471,ERROR,Product absent from accepted master,orders
+A6_03,L100008716,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100020777,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100037961,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100052708,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100059248,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100087748,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100000890,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100035934,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100051567,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100084651,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100011995,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100037721,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100055218,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100099038,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018279,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100031528,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100023372,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100083924,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100084956,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100088393,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100022132,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100055612,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100019522,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100041626,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100078170,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100084531,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100094858,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L100025732,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100058668,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100069952,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100046723,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100054017,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100019044,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100021992,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100029266,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100046360,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100064806,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100066825,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100071686,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100074219,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100099864,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100000006,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100016615,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100033361,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100043219,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100074614,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100012907,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100066627,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100074765,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100011620,ERROR,Product absent from accepted master,orders
+INVALID_CUSTOMER_ID,L100013592,ERROR,Customer absent from accepted master,orders
+INVALID_PRODUCT_ID,L100016411,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100031919,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100055592,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100067427,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100000627,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100034541,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100091050,ERROR,Product absent from accepted master,orders
+A6_03,L100041765,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100083582,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100048438,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100049962,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100050927,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100061024,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100080443,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100092849,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100067211,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100000381,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100094243,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100098155,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100000385,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100019852,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100036866,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100050872,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100069436,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018818,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100038652,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100064371,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100086680,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100090137,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100014710,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100097080,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100006891,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100009732,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100009830,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100043343,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+INVALID_PRODUCT_ID,L100075426,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100082321,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100086880,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100008812,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100036205,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100041176,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100030599,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100035082,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100084629,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100024875,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100042092,ERROR,Product absent from accepted master,orders
+A6_02,L100000102,ERROR,Conflicting order statuses for the same order,orders
+INVALID_PRODUCT_ID,L100006439,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100006642,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100009235,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100044065,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100002210,ERROR,Product absent from accepted master,orders
+INVALID_QUANTITY,L100000012,ERROR,Quantity is not a positive integer,orders
+INVALID_PRODUCT_ID,L100008680,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100037700,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100062540,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100069324,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100070755,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100085977,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100087956,ERROR,Product absent from accepted master,orders
+INVALID_PRODUCT_ID,L100098770,ERROR,Product absent from accepted master,orders
+A6_03,L100008548,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100008549,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100015546,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100034366,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100041858,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100072471,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100079394,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100049735,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100073192,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100015974,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100023129,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100045507,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100064709,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100003645,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100097737,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100050852,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100077322,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100084015,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100018004,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100035796,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100042710,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100046063,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100053819,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100036305,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100090689,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100023345,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders
+A6_03,L100057514,WARNING,"High net transaction value: greater than 50,000 (warning only)",orders

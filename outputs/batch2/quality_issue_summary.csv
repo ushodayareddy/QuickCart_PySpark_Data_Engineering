@@ -1,0 +1,7 @@
+dataset,rule_id,severity,distinct_record_keys
+orders,A6_03,WARNING,14
+customers,INVALID_DATE,ERROR,1
+orders,INVALID_PRODUCT_ID,ERROR,8
+products,INVALID_PRICE,ERROR,1
+products,DUPLICATE_KEY,ERROR,1
+customers,DUPLICATE_KEY,ERROR,1

@@ -1,0 +1,67 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/24 16:45:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/24 16:45:37 WARN MacAddressUtil: Failed to find a usable hardware address from the network interfaces; using random bytes: 82:69:a7:b8:61:b4:97:79
+Spark version: 4.0.1
+[Stage 0:>                                                          (0 + 1) / 1]                                                                                PROFILE customers: source=5001, malformed CSV=0, missing={'customer_id': 0, 'customer_name': 0, 'email': 0, 'city': 0, 'customer_segment': 0, 'registration_date': 0}
+RAW SCHEMA customers: struct<customer_id:string,customer_name:string,email:string,city:string,customer_segment:string,registration_date:string,_corrupt_record:string>
+PROFILE products: source=501, malformed CSV=0, missing={'product_id': 0, 'product_name': 0, 'category': 0, 'brand': 0, 'list_price': 0, 'active_flag': 0}
+RAW SCHEMA products: struct<product_id:string,product_name:string,category:string,brand:string,list_price:string,active_flag:string,_corrupt_record:string>
+PROFILE orders: source=4001, malformed CSV=0, missing={'order_line_id': 0, 'order_id': 0, 'order_date': 0, 'customer_id': 0, 'product_id': 0, 'quantity': 0, 'unit_price': 0, 'discount': 0, 'channel': 0, 'city': 0, 'order_status': 0}
+RAW SCHEMA orders: struct<order_line_id:string,order_id:string,order_date:string,customer_id:string,product_id:string,quantity:string,unit_price:string,discount:string,channel:string,city:string,order_status:string,_corrupt_record:string>
+PROFILE payments: source=1942, malformed CSV=0, missing={'payment_id': 0, 'order_id': 0, 'payment_date': 0, 'payment_method': 0, 'payment_amount': 0, 'payment_status': 0}
+RAW SCHEMA payments: struct<payment_id:string,order_id:string,payment_date:string,payment_method:string,payment_amount:string,payment_status:string,_corrupt_record:string>
+PROFILE deliveries: source=1827, malformed CSV=0, missing={'delivery_id': 0, 'order_id': 0, 'dispatch_date': 138, 'delivery_date': 436, 'delivery_status': 0, 'courier_partner': 0}
+RAW SCHEMA deliveries: struct<delivery_id:string,order_id:string,dispatch_date:string,delivery_date:string,delivery_status:string,courier_partner:string,_corrupt_record:string>
+[Stage 20:>                                                         (0 + 1) / 1][Stage 22:=============================>                            (4 + 2) / 8]                                                                                RECONCILE customers: 5001 = 4999 accepted + 2 rejected; no duplicate accepted keys
+CLEAN SCHEMA customers: struct<customer_id:string,customer_name:string,email:string,city:string,customer_segment:string,registration_date:date>
+RECONCILE products: 501 = 499 accepted + 2 rejected; no duplicate accepted keys
+CLEAN SCHEMA products: struct<product_id:string,product_name:string,category:string,brand:string,list_price:decimal(18,2),active_flag:int>
+RECONCILE orders: 4001 = 3993 accepted + 8 rejected; no duplicate accepted keys
+CLEAN SCHEMA orders: struct<order_line_id:string,order_id:string,order_date:date,customer_id:string,product_id:string,quantity:int,unit_price:decimal(18,2),discount:decimal(18,2),channel:string,city:string,order_status:string>
+RECONCILE payments: 1942 = 1942 accepted + 0 rejected; no duplicate accepted keys
+CLEAN SCHEMA payments: struct<payment_id:string,order_id:string,payment_date:date,payment_method:string,payment_amount:decimal(18,2),payment_status:string>
+RECONCILE deliveries: 1827 = 1827 accepted + 0 rejected; no duplicate accepted keys
+CLEAN SCHEMA deliveries: struct<delivery_id:string,order_id:string,dispatch_date:date,delivery_date:date,delivery_status:string,courier_partner:string>
+[Stage 140:>                                                        (0 + 1) / 1]                                                                                
+T06 - NONBLANK RAW VALUES THAT FAILED CONVERSION (before / accepted after)
++----------+-----------------+--------------------------+-------------------------+---------------------------------+
+|dataset   |field            |conversion_failures_before|conversion_failures_after|accepted_nulls_including_optional|
++----------+-----------------+--------------------------+-------------------------+---------------------------------+
+|customers |registration_date|1                         |0                        |0                                |
+|deliveries|delivery_date    |0                         |0                        |436                              |
+|deliveries|dispatch_date    |0                         |0                        |138                              |
+|orders    |discount         |0                         |0                        |0                                |
+|orders    |order_date       |0                         |0                        |0                                |
+|orders    |quantity         |0                         |0                        |0                                |
+|orders    |unit_price       |0                         |0                        |0                                |
+|payments  |payment_amount   |0                         |0                        |0                                |
+|payments  |payment_date     |0                         |0                        |0                                |
+|products  |list_price       |0                         |0                        |0                                |
++----------+-----------------+--------------------------+-------------------------+---------------------------------+
+
+[Stage 151:=======================>                               (24 + 2) / 56][Stage 151:=================================>                     (34 + 2) / 56][Stage 151:===================================================>   (52 + 2) / 56]                                                                                [Stage 186:=================================================>     (36 + 2) / 40]                                                                                
+A6 - ADVANCED DATA QUALITY (distinct record keys, not total rejected rows)
++-------+-------+--------+--------------------+
+|dataset|rule_id|severity|distinct_record_keys|
++-------+-------+--------+--------------------+
+|orders |A6_03  |WARNING |14                  |
++-------+-------+--------+--------------------+
+
+
+ORDER-LEVEL LINK EXCEPTIONS (retained for downstream reconciliation)
++--------------------+-----+
+|exception_type      |count|
++--------------------+-----+
+|MISSING_DELIVERIES  |82   |
+|MISSING_PAYMENTS    |77   |
+|UNMATCHED_DELIVERIES|1    |
+|UNMATCHED_PAYMENTS  |1    |
++--------------------+-----+
+
+
+PRE-INTEGRATION CONTROL TOTAL: {"accepted_order_lines": 3993, "distinct_orders": 1820, "gross_amount": "17812235.00", "discount_amount": "1072488.10", "net_sales": "16739746.90"}
+PASS: source-to-clean/rejected reconciliation; business-key uniqueness; T06 clean conversion check. 45.04s
+OUTPUT: /workspace/scratch/488e4d7c2171/day5_jyo/outputs/batch2

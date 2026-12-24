@@ -1,0 +1,5 @@
+dataset,rule_id,severity,distinct_record_keys
+orders,A6_03,WARNING,235
+deliveries,A6_04,ERROR,1
+payments,A6_01,WARNING,2
+orders,A6_02,ERROR,2
