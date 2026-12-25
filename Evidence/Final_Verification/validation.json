@@ -1,0 +1,22 @@
+{
+  "line_mismatches": 0,
+  "duplicate_lines": 0,
+  "missing_customers": 0,
+  "missing_products": 0,
+  "source_keys": 103782,
+  "source_net": "421466158.05",
+  "saved_net": "421466158.05",
+  "saved_rows": 103782,
+  "payments": {
+    "multiple": 5491,
+    "missing": 1669,
+    "unmatched_ids": 28,
+    "unmatched_records": 31
+  },
+  "deliveries": {
+    "multiple": 2401,
+    "missing": 2107,
+    "unmatched_ids": 30,
+    "unmatched_records": 30
+  }
+}
