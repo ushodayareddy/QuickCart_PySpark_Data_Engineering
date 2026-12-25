@@ -1,0 +1,85 @@
+== Physical Plan ==
+* HashAggregate (14)
++- Exchange (13)
+   +- * HashAggregate (12)
+      +- * Project (11)
+         +- * SortMergeJoin LeftOuter (10)
+            :- * Sort (5)
+            :  +- Exchange (4)
+            :     +- * Project (3)
+            :        +- * ColumnarToRow (2)
+            :           +- Scan parquet  (1)
+            +- * Sort (9)
+               +- Exchange (8)
+                  +- * Filter (7)
+                     +- Scan csv  (6)
+
+
+(1) Scan parquet
+Output [3]: [product_id#1, net_sales#13, order_month#30]
+Batched: true
+Location: InMemoryFileIndex [file:<repo>/local_outputs/curated/snapshots/batch2-c71a06bf074a/fact]
+PartitionFilters: [isnotnull(order_month#30), (order_month#30 = 2026-12)]
+ReadSchema: struct<product_id:string,net_sales:decimal(30,2)>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [3]: [product_id#1, net_sales#13, order_month#30]
+
+(3) Project [codegen id : 1]
+Output [2]: [product_id#1, net_sales#13]
+Input [3]: [product_id#1, net_sales#13, order_month#30]
+
+(4) Exchange
+Input [2]: [product_id#1, net_sales#13]
+Arguments: hashpartitioning(product_id#1, 8), ENSURE_REQUIREMENTS, [plan_id=220]
+
+(5) Sort [codegen id : 2]
+Input [2]: [product_id#1, net_sales#13]
+Arguments: [product_id#1 ASC NULLS FIRST], false, 0
+
+(6) Scan csv
+Output [2]: [product_id#130, category#132]
+Batched: false
+Location: InMemoryFileIndex [file:<repo>/outputs/batch2/clean/products.csv]
+PushedFilters: [IsNotNull(product_id)]
+ReadSchema: struct<product_id:string,category:string>
+
+(7) Filter [codegen id : 3]
+Input [2]: [product_id#130, category#132]
+Condition : isnotnull(product_id#130)
+
+(8) Exchange
+Input [2]: [product_id#130, category#132]
+Arguments: hashpartitioning(product_id#130, 8), ENSURE_REQUIREMENTS, [plan_id=228]
+
+(9) Sort [codegen id : 4]
+Input [2]: [product_id#130, category#132]
+Arguments: [product_id#130 ASC NULLS FIRST], false, 0
+
+(10) SortMergeJoin [codegen id : 5]
+Left keys [1]: [product_id#1]
+Right keys [1]: [product_id#130]
+Join type: LeftOuter
+Join condition: None
+
+(11) Project [codegen id : 5]
+Output [2]: [net_sales#13, category#132]
+Input [4]: [product_id#1, net_sales#13, product_id#130, category#132]
+
+(12) HashAggregate [codegen id : 5]
+Input [2]: [net_sales#13, category#132]
+Keys [1]: [category#132]
+Functions [1]: [partial_sum(net_sales#13)]
+Aggregate Attributes [2]: [sum#215, isEmpty#216]
+Results [3]: [category#132, sum#217, isEmpty#218]
+
+(13) Exchange
+Input [3]: [category#132, sum#217, isEmpty#218]
+Arguments: hashpartitioning(category#132, 8), ENSURE_REQUIREMENTS, [plan_id=237]
+
+(14) HashAggregate [codegen id : 6]
+Input [3]: [category#132, sum#217, isEmpty#218]
+Keys [1]: [category#132]
+Functions [1]: [sum(net_sales#13)]
+Aggregate Attributes [1]: [sum(net_sales#13)#176]
+Results [2]: [category#132, sum(net_sales#13)#176 AS revenue#172]

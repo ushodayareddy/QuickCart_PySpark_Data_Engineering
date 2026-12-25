@@ -133,3 +133,64 @@ Read `HANDOFF_TO_TEAM.md` before integrating. `ingestion_checks.sql` provides Sp
 - Explicit column order and supported statuses match these shared generated files. Normalize any later schema/code changes with the team before integration. Date parsing supports ISO and dd/MM/yyyy; invalid supplied dates are quarantined.
 - Runtime depends on environment. Baseline reference run used actual local PySpark and took about 70 seconds; second batch about 45 seconds. Jyothsna’s Windows run completed in 74.66 seconds and 48.06 seconds respectively. Both local independent tests passed, and baseline Spark SQL verification passed. These timings are not a performance comparison.
 - The full project has not yet been integrated; no claims that downstream joins, Parquet persistence, A2 or final submission are complete.
+
+## Shreya — running Missions 6–9, A2 and T08
+
+The downstream pipeline now processes both **existing clean batches**. The earlier ingestion
+notes describe the original handoff. No generation or ingestion command is needed.
+See the [individual report and demo](Documentation/Individual_Contributions/Shreya_Day05_Individual_Contribution.md),
+[execution logs and plans](Evidence/Shreya), [screenshots](Screenshots/Shreya) and
+[submitted cumulative snapshot](outputs/curated/current.json).
+
+Tested with Python 3.12.3, Java 17 and PySpark 4.0.1. Use Python 3.11 or 3.12.
+Set JAVA_HOME to your JDK 17 installation. From the repository root on macOS or Linux run
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+export PYSPARK_PYTHON="$VIRTUAL_ENV/bin/python"
+python spark_pipeline.py batch1 batch2
+python spark_pipeline.py batch2
+python validate_pipeline.py
+python investigate_pipeline.py
+python -m unittest -v test_spark_pipeline
+```
+
+On Windows use `.venv\Scripts\Activate.ps1` in PowerShell and set
+`$env:PYSPARK_PYTHON = (Get-Command python).Source`. Local Spark must support native
+Parquet writes. The team’s Windows CSV adapter is for ingestion only.
+
+By default, runs read `outputs/{batch1,batch2}/clean` and write under
+`local_outputs/curated`. Pass `--inputs` and `--output` consistently to all three scripts.
+The runner accepts `--master 'local[2]' --partitions 8`. The validation and investigation
+scripts accept `--evidence` (default `local_outputs/evidence`). Validation also accepts
+`--raw input`. To verify the committed snapshot directly run
+`python validate_pipeline.py --output outputs/curated`. The regression tests use that snapshot.
+Use a fresh output directory for a new demonstration. An existing checkpoint skips completed batches.
+
+```mermaid
+flowchart LR
+    A[Typed clean CSVs] --> B[Check batch and date watermark]
+    B -->|New lines| C[Team integration]
+    B -->|Exact replay| D[Record exclusion]
+    B -->|Committed batch| E[Check saved controls and skip]
+    C --> F[Combine with prior fact]
+    F --> G[Monthly Parquet and 16 reports]
+    G --> H[Read back and validate]
+    H --> I[Replace current.json]
+    I --> J[Independent SQL and CSV checks]
+```
+
+Read the snapshot selected by `current.json`. Reading every snapshot together would
+count earlier history repeatedly.
+
+```python
+from pathlib import Path
+from spark_pipeline import latest, session
+root = Path("outputs/curated")
+spark = session("local[2]", 8)
+fact = spark.read.parquet(str(root / latest(root)["snapshot"] / "fact"))
+fact.groupBy("order_month").count().orderBy("order_month").show()
+spark.stop()
+```

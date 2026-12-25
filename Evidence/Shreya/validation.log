@@ -1,0 +1,16 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 14:24:10 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+PASS {'batch': 'batch1', 'dataset': 'orders', 'source': 100001, 'accepted': 99790, 'rejected': 211, 'replays': 0, 'joined_new': 99790, 'new_sales': '404727387.80', 'cumulative_output': 99790, 'cumulative_sales': Decimal('404727387.80')}
+Verified exact replay L100000501 2026-12-19
+PASS {'batch': 'batch2', 'dataset': 'orders', 'source': 4001, 'accepted': 3993, 'rejected': 8, 'replays': 1, 'joined_new': 3992, 'new_sales': '16738770.25', 'cumulative_output': 103782, 'cumulative_sales': Decimal('421466158.05')}
+PASS source = accepted + rejected for all 10 inputs
+PASS Spark SQL {'line_mismatches': 0, 'duplicate_lines': 0, 'missing_customers': 0, 'missing_products': 0, 'source_keys': 103782, 'source_net': Decimal('421466158.05'), 'saved_net': Decimal('421466158.05'), 'saved_rows': 103782}
+PASS 60 product_id rankings including spend and tie-breaks
+PASS 80 customer_id rankings including spend and tie-breaks
+PASS 47320 distinct orders
+PASS payments {'multiple': 5491, 'missing': 1669, 'unmatched_ids': 28, 'unmatched_records': 31}
+PASS deliveries {'multiple': 2401, 'missing': 2107, 'unmatched_ids': 30, 'unmatched_records': 30}
+PASS all 16 Parquet report row counts and both cumulative controls

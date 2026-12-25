@@ -1,0 +1,8 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 14:23:03 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-25 14:23:06,222 INFO Spark 4.0.1 | local[2] | shuffle partitions 8
+2026-12-25 14:23:11,455 INFO SKIP batch2 | checkpoint matched | 0 writes | read-back {'lines': 103782, 'net': '421466158.05', 'watermark': '2026-12-24'}
+2026-12-25 14:23:11,689 INFO Closing down clientserver connection

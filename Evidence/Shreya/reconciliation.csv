@@ -1,0 +1,11 @@
+batch,dataset,source,accepted,rejected,replays,joined_new,new_sales,cumulative_output,cumulative_sales
+batch1,customers,5001,4999,2,,,,,
+batch1,products,501,499,2,,,,,
+batch1,payments,49236,49231,5,,,,,
+batch1,deliveries,45819,45817,2,,,,,
+batch1,orders,100001,99790,211,0,99790,404727387.80,99790,404727387.80
+batch2,customers,5001,4999,2,,,,,
+batch2,products,501,499,2,,,,,
+batch2,payments,1942,1942,0,,,,,
+batch2,deliveries,1827,1827,0,,,,,
+batch2,orders,4001,3993,8,1,3992,16738770.25,103782,421466158.05
