@@ -1,0 +1,26 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 14:26:30 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+test_changed_history_stops (test_spark_pipeline.PipelineTests.test_changed_history_stops) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 62039), raddr=('127.0.0.1', 62038)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_existing_key_with_new_date_stops (test_spark_pipeline.PipelineTests.test_existing_key_with_new_date_stops) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 62041), raddr=('127.0.0.1', 62040)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 62044), raddr=('127.0.0.1', 62043)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_restart_does_not_touch_published_files (test_spark_pipeline.PipelineTests.test_restart_does_not_touch_published_files) ... /Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/socket.py:778: ResourceWarning: unclosed <socket.socket fd=9, family=2, type=1, proto=6, laddr=('127.0.0.1', 62047), raddr=('127.0.0.1', 62046)>
+  self._sock = None
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_wrong_sequence_stops (test_spark_pipeline.PipelineTests.test_wrong_sequence_stops) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 10.727s
+
+OK

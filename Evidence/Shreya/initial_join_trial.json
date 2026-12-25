@@ -1,0 +1,54 @@
+{
+  "spark": "4.0.1",
+  "master": "local[2]",
+  "aqe": false,
+  "elapsed_ms": {
+    "merge": [
+      84.93,
+      70.51,
+      75.59,
+      63.15,
+      63.84,
+      67.43
+    ],
+    "broadcast": [
+      87.96,
+      86.3,
+      76.08,
+      51.64,
+      72.74,
+      55.48
+    ]
+  },
+  "median_ms": {
+    "merge": 68.97,
+    "broadcast": 74.41
+  },
+  "reduction_pct": -7.9,
+  "result": [
+    {
+      "category": "Beauty",
+      "revenue": "13653195.55"
+    },
+    {
+      "category": "Electronics",
+      "revenue": "58632625.25"
+    },
+    {
+      "category": "Fashion",
+      "revenue": "10277009.50"
+    },
+    {
+      "category": "Grocery",
+      "revenue": "12649910.95"
+    },
+    {
+      "category": "Home",
+      "revenue": "9807523.85"
+    },
+    {
+      "category": "Sports",
+      "revenue": "11743325.70"
+    }
+  ]
+}

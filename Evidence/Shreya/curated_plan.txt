@@ -1,0 +1,40 @@
+== Physical Plan ==
+* HashAggregate (6)
++- Exchange (5)
+   +- * HashAggregate (4)
+      +- * Project (3)
+         +- * ColumnarToRow (2)
+            +- Scan parquet  (1)
+
+
+(1) Scan parquet
+Output [3]: [net_sales#13, category#18, order_month#30]
+Batched: true
+Location: InMemoryFileIndex [file:<repo>/local_outputs/curated/snapshots/batch2-c71a06bf074a/fact]
+PartitionFilters: [isnotnull(order_month#30), (order_month#30 = 2026-12)]
+ReadSchema: struct<net_sales:decimal(30,2),category:string>
+
+(2) ColumnarToRow [codegen id : 1]
+Input [3]: [net_sales#13, category#18, order_month#30]
+
+(3) Project [codegen id : 1]
+Output [2]: [net_sales#13, category#18]
+Input [3]: [net_sales#13, category#18, order_month#30]
+
+(4) HashAggregate [codegen id : 1]
+Input [2]: [net_sales#13, category#18]
+Keys [1]: [category#18]
+Functions [1]: [partial_sum(net_sales#13)]
+Aggregate Attributes [2]: [sum#231, isEmpty#232]
+Results [3]: [category#18, sum#233, isEmpty#234]
+
+(5) Exchange
+Input [3]: [category#18, sum#233, isEmpty#234]
+Arguments: hashpartitioning(category#18, 8), ENSURE_REQUIREMENTS, [plan_id=382]
+
+(6) HashAggregate [codegen id : 2]
+Input [3]: [category#18, sum#233, isEmpty#234]
+Keys [1]: [category#18]
+Functions [1]: [sum(net_sales#13)]
+Aggregate Attributes [1]: [sum(net_sales#13)#214]
+Results [2]: [category#18, sum(net_sales#13)#214 AS revenue#182]

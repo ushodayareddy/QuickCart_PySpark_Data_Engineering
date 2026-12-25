@@ -1,0 +1,17 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 14:24:34 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Spark 4.0.1 | local[2] | 8 shuffle partitions | 1 warm-up + 6 rotating trials
+merge SortMergeJoin | PartitionFilters: [isnotnull(order_month#30), (order_month#30 = 2026-12)]
+broadcast BroadcastHashJoin | PartitionFilters: [isnotnull(order_month#30), (order_month#30 = 2026-12)]
+curated HashAggregate | PartitionFilters: [isnotnull(order_month#30), (order_month#30 = 2026-12)]
+December category totals [Row(category='Beauty', revenue=Decimal('13653195.55')), Row(category='Electronics', revenue=Decimal('58632625.25')), Row(category='Fashion', revenue=Decimal('10277009.50')), Row(category='Grocery', revenue=Decimal('12649910.95')), Row(category='Home', revenue=Decimal('9807523.85')), Row(category='Sports', revenue=Decimal('11743325.70'))]
+Elapsed ms {'merge': [148.01, 77.16, 109.08, 71.3, 68.67, 69.54], 'broadcast': [98.25, 85.37, 81.6, 149.25, 86.37, 64.58], 'curated': [81.35, 56.03, 59.32, 111.42, 61.58, 56.49]}
+Median ms {'merge': 74.22999999999999, 'broadcast': 85.87, 'curated': 60.45}
+Curated vs merge runtime reduction 18.6% | all category results identical
+T08 append batch1 | 99790 rows | 0 extra | 404727387.80 sales
+T08 append batch2 | 103783 rows | 1 extra | 421467134.70 sales
+T08 append batch2 | 107776 rows | 3994 extra | 438206881.60 sales
+T08 published     | 103782 rows | 0 extra | 421466158.05 sales

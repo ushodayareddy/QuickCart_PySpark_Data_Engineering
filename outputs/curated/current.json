@@ -1,0 +1,105 @@
+{
+  "snapshot": "snapshots/batch2-c71a06bf074a",
+  "controls": {
+    "lines": 103782,
+    "net": "421466158.05",
+    "watermark": "2026-12-24"
+  },
+  "schema": {
+    "order_id": "string",
+    "product_id": "string",
+    "customer_id": "string",
+    "order_line_id": "string",
+    "order_date": "date",
+    "quantity": "int",
+    "unit_price": "decimal(18,2)",
+    "discount": "decimal(18,2)",
+    "channel": "string",
+    "city": "string",
+    "order_status": "string",
+    "gross_amount": "decimal(29,2)",
+    "discount_amount": "decimal(18,2)",
+    "net_sales": "decimal(30,2)",
+    "customer_name": "string",
+    "customer_segment": "string",
+    "customer_city": "string",
+    "product_name": "string",
+    "category": "string",
+    "brand": "string",
+    "payment_count": "bigint",
+    "successful_payment_amount": "decimal(28,2)",
+    "has_successful_payment": "int",
+    "has_pending_payment": "int",
+    "delivery_count": "bigint",
+    "has_delivered_record": "int",
+    "has_transit_record": "int",
+    "avg_delivery_duration": "double",
+    "payment_outcome": "string",
+    "delivery_outcome": "string",
+    "order_month": "string"
+  },
+  "batches": {
+    "batch1": {
+      "sha256": "b31b5635fa4dc19c412a1eb1e749670e724f045ba239103d64d8d73bab488273",
+      "accepted": {
+        "lines": 99790,
+        "net": "404727387.80",
+        "watermark": "2026-12-20"
+      },
+      "replay": [],
+      "joined": {
+        "lines": 99790,
+        "net": "404727387.80",
+        "watermark": "2026-12-20"
+      },
+      "output": {
+        "lines": 99790,
+        "net": "404727387.80",
+        "watermark": "2026-12-20"
+      }
+    },
+    "batch2": {
+      "sha256": "0001e2268b581317b3c172107d3a2841d70391a6558be7e495f88f5c3eed6540",
+      "accepted": {
+        "lines": 3993,
+        "net": "16739746.90",
+        "watermark": "2026-12-24"
+      },
+      "replay": [
+        {
+          "order_line_id": "L100000501",
+          "order_date": "2026-12-19",
+          "net_sales": "976.65"
+        }
+      ],
+      "joined": {
+        "lines": 3992,
+        "net": "16738770.25",
+        "watermark": "2026-12-24"
+      },
+      "output": {
+        "lines": 103782,
+        "net": "421466158.05",
+        "watermark": "2026-12-24"
+      }
+    }
+  },
+  "report_rows": {
+    "daily_revenue": 85,
+    "monthly_revenue": 3,
+    "category_revenue": 6,
+    "channel_revenue": 2,
+    "customer_lifetime_spend": 4999,
+    "top_10_products": 60,
+    "top_10_customers": 80,
+    "running_daily_revenue": 85,
+    "latest_customer_orders": 4999,
+    "payment_status_summary": 3,
+    "delivery_status_summary": 3,
+    "delivery_duration": 3,
+    "missing_payments": 1669,
+    "missing_deliveries": 2107,
+    "unmatched_payments": 31,
+    "unmatched_deliveries": 30
+  }
+}

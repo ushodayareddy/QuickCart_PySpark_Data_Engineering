@@ -1,0 +1,19 @@
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/12/25 14:22:18 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-12-25 14:22:21,036 INFO Spark 4.0.1 | local[2] | shuffle partitions 8
+2026-12-25 14:22:25,126 INFO batch1 accepted {'lines': 99790, 'net': '404727387.80', 'watermark': '2026-12-20'} | prior watermark None | replay []
+2026-12-25 14:22:28,223 INFO batch1 joined new lines {'lines': 99790, 'net': '404727387.80', 'watermark': '2026-12-20'}
+2026-12-25 14:22:34,032 INFO PASS schema (31 columns), keys, count, sales and sample [Row(order_line_id='L100000010', order_date=datetime.date(2026, 10, 26), order_month='2026-10', net_sales=Decimal('8102.20'), payment_outcome='SUCCESS'), Row(order_line_id='L100000011', order_date=datetime.date(2026, 10, 26), order_month='2026-10', net_sales=Decimal('59960.00'), payment_outcome='SUCCESS'), Row(order_line_id='L100000013', order_date=datetime.date(2026, 11, 5), order_month='2026-11', net_sales=Decimal('7886.70'), payment_outcome='SUCCESS')]
+2026-12-25 14:22:34,250 INFO Parquet months [Row(order_month='2026-10', count=38457), Row(order_month='2026-11', count=36718), Row(order_month='2026-12', count=24615)]
+2026-12-25 14:22:44,017 INFO Read back 16 Parquet reports | rows {'daily_revenue': 81, 'monthly_revenue': 3, 'category_revenue': 6, 'channel_revenue': 2, 'customer_lifetime_spend': 4998, 'top_10_products': 60, 'top_10_customers': 80, 'running_daily_revenue': 81, 'latest_customer_orders': 4998, 'payment_status_summary': 3, 'delivery_status_summary': 3, 'delivery_duration': 3, 'missing_payments': 1593, 'missing_deliveries': 2026, 'unmatched_payments': 30, 'unmatched_deliveries': 29}
+2026-12-25 14:22:44,025 INFO COMMIT batch1 | {'lines': 99790, 'net': '404727387.80', 'watermark': '2026-12-20'} | 22.99 s
+2026-12-25 14:22:48,847 INFO batch2 accepted {'lines': 3993, 'net': '16739746.90', 'watermark': '2026-12-24'} | prior watermark 2026-12-20 | replay [{'order_line_id': 'L100000501', 'order_date': datetime.date(2026, 12, 19), 'net_sales': Decimal('976.65')}]
+2026-12-25 14:22:50,143 INFO batch2 joined new lines {'lines': 3992, 'net': '16738770.25', 'watermark': '2026-12-24'}
+2026-12-25 14:22:52,880 INFO PASS schema (31 columns), keys, count, sales and sample [Row(order_line_id='L200000001', order_date=datetime.date(2026, 12, 21), order_month='2026-12', net_sales=Decimal('8479.60'), payment_outcome='SUCCESS'), Row(order_line_id='L200000002', order_date=datetime.date(2026, 12, 21), order_month='2026-12', net_sales=Decimal('4202.40'), payment_outcome='SUCCESS'), Row(order_line_id='L200000003', order_date=datetime.date(2026, 12, 21), order_month='2026-12', net_sales=Decimal('421.20'), payment_outcome='SUCCESS')]
+2026-12-25 14:22:53,028 INFO Parquet months [Row(order_month='2026-10', count=38457), Row(order_month='2026-11', count=36718), Row(order_month='2026-12', count=28607)]
+2026-12-25 14:23:01,688 INFO Read back 16 Parquet reports | rows {'daily_revenue': 85, 'monthly_revenue': 3, 'category_revenue': 6, 'channel_revenue': 2, 'customer_lifetime_spend': 4999, 'top_10_products': 60, 'top_10_customers': 80, 'running_daily_revenue': 85, 'latest_customer_orders': 4999, 'payment_status_summary': 3, 'delivery_status_summary': 3, 'delivery_duration': 3, 'missing_payments': 1669, 'missing_deliveries': 2107, 'unmatched_payments': 31, 'unmatched_deliveries': 30}
+2026-12-25 14:23:01,691 INFO COMMIT batch2 | {'lines': 103782, 'net': '421466158.05', 'watermark': '2026-12-24'} | 17.63 s
+2026-12-25 14:23:01,777 INFO Closing down clientserver connection
