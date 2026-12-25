@@ -1,4 +1,69 @@
-# QuickCart — Day 05 PySpark ingestion and data quality
+# QuickCart — Day 05 PySpark Data Engineering
+
+**HCL Model Hackathon | Final Integrated Team Project**
+
+## Project Status
+
+All three team modules have been integrated and independently verified using Apache Spark 4.0.1, Python 3.11 and Java 21.
+
+## Team Contributions
+
+| Team Member | Responsibility |
+|---|---|
+| Gunda Jyothsna Sree | Distributed ingestion, data cleansing, A6 and T06 |
+| Ushodaya | Multi-source integration, business analytics, Window functions, SQL validation and final team verification |
+| Shreya | Parquet storage, performance investigation, reconciliation, incremental processing and checkpoint recovery |
+
+## Final Verified Results
+
+| Metric | Result |
+|---|---:|
+| Total source order lines | 104,002 |
+| Rejected order lines | 219 |
+| Historical replays excluded | 1 |
+| Unique accepted order lines | 103,782 |
+| Distinct orders | 47,320 |
+| Total net sales (synthetic units) | 421,466,158.05 |
+| Duplicate order lines | 0 |
+| Missing customer or product keys | 0 |
+| Validated Parquet reports | 16 |
+| Validated product and customer rankings | 140 |
+| Regression tests | 4/4 passed |
+
+## Incremental Execution
+
+| Execution | New lines | Cumulative lines | Net sales |
+|---|---:|---:|---:|
+| Batch 1 | 99,790 | 99,790 | 404,727,387.80 |
+| Batch 2 | 3,992 | 103,782 | 421,466,158.05 |
+| Batch 2 restart | 0 | 103,782 | 421,466,158.05 |
+
+The checkpointed restart performed zero writes, confirming idempotency.
+
+## Final Verification Evidence
+
+- [Reconciliation report](Evidence/Final_Verification/reconciliation.csv)
+- [Validation report](Evidence/Final_Verification/validation.json)
+- [Execution screenshots](Screenshots/Final_Verification/)
+- [Individual contribution reports](Documentation/Individual_Contributions/)
+
+## Run the Integrated Pipeline
+
+Use an active Python environment with dependencies installed and JAVA_HOME configured. Choose a fresh output directory for a new run.
+
+```bash
+python spark_pipeline.py batch1 --output local_outputs/team_demo
+python spark_pipeline.py batch2 --output local_outputs/team_demo
+python spark_pipeline.py batch2 --output local_outputs/team_demo
+python validate_pipeline.py --output local_outputs/team_demo
+python -m unittest test_spark_pipeline -v
+```
+
+## Detailed Module Documentation
+
+The following sections preserve the original module documentation and handoff instructions.
+
+## Jyothsna — Ingestion and Data Quality
 **HCL Model Hackathon | Assigned engineer: Gunda Jyothsna Sree**
 
 This package implements Missions 1 and 2, advanced extension A6, mandatory troubleshooting T06, and ingestion-side reconciliation. It is a handoff to Ushodaya (integration/analytics) and Shreya (storage, optimization, repeatability and incremental loading). It does not claim their downstream tasks are implemented.
@@ -132,7 +197,7 @@ Read `HANDOFF_TO_TEAM.md` before integrating. `ingestion_checks.sql` provides Sp
 - Local named CSV writing deliberately uses one output part to make team sharing easy at this scale. On distributed clusters, reuse DataFrames and use parallel partitioned Parquet (Shreya's task); avoid forcing a single output file, and tune partitions based on actual workload.
 - Explicit column order and supported statuses match these shared generated files. Normalize any later schema/code changes with the team before integration. Date parsing supports ISO and dd/MM/yyyy; invalid supplied dates are quarantined.
 - Runtime depends on environment. Baseline reference run used actual local PySpark and took about 70 seconds; second batch about 45 seconds. Jyothsna’s Windows run completed in 74.66 seconds and 48.06 seconds respectively. Both local independent tests passed, and baseline Spark SQL verification passed. These timings are not a performance comparison.
-- The full project has not yet been integrated; no claims that downstream joins, Parquet persistence, A2 or final submission are complete.
+- These ingestion-stage notes describe the original handoff. The downstream implementation has since been integrated and verified.
 
 ## Shreya — running Missions 6–9, A2 and T08
 
